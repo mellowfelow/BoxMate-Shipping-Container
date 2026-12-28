@@ -1,0 +1,6 @@
+{
+  "name": "Box Mate Shipping Containers",
+  "description": "Shipping containers for sale Australia-wide. New & used 10ft, 20ft, 40ft & High Cube units, homes & pools — Inc. GST with instant delivery quotes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

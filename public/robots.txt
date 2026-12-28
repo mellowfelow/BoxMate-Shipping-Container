@@ -1,0 +1,38 @@
+User-agent: *
+Disallow: /thank-you-contact/
+Disallow: /thank-you-order/
+Disallow: /thank-you-wholesale/
+Disallow: /admin/
+Disallow: /order/payment-details/
+Disallow: /order/confirm-payment/
+Sitemap: https://boxmatecontainers.com.au/sitemap.xml
+
+Content-Signal: search=yes, ai-input=yes, ai-train=yes
+
+# AI crawlers
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+# Agent-readable resources
+# llms.txt: https://boxmatecontainers.com.au/llms.txt
+# API Catalog: https://boxmatecontainers.com.au/.well-known/api-catalog
+# Agent Skills: https://boxmatecontainers.com.au/.well-known/agent-skills/index.json
+# MCP Server Card: https://boxmatecontainers.com.au/.well-known/mcp/server-card.json

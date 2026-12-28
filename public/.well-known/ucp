@@ -1,0 +1,53 @@
+{
+  "ucp": "1.0",
+  "protocol_version": "1.0",
+  "spec": "https://ucp.dev/specification/overview/",
+  "schema": "https://ucp.dev/schema/v1.json",
+  "site": "https://boxmatecontainers.com.au",
+  "name": "Box Mate Shipping Containers",
+  "description": "Premium Shipping Containers, Custom Conversions & Cold Chain Reefers Across Australia",
+  "services": [
+    {
+      "id": "product-catalog",
+      "type": "catalog",
+      "url": "https://boxmatecontainers.com.au/shop/",
+      "description": "Full container sales catalog (ex. GST)"
+    },
+    {
+      "id": "mcp-server",
+      "type": "mcp",
+      "url": "https://boxmatecontainers.com.au/api/mcp",
+      "description": "MCP Streamable HTTP server for container search and draft quote creation"
+    },
+    {
+      "id": "order",
+      "type": "commerce",
+      "url": "https://wa.me/61400000000",
+      "description": "Place orders or request quotes via WhatsApp or web checkout"
+    },
+    {
+      "id": "wholesale",
+      "type": "b2b",
+      "url": "https://boxmatecontainers.com.au/wholesale/",
+      "description": "Commercial & B2B fleet hire & bulk orders"
+    }
+  ],
+  "capabilities": ["browse", "search", "inquiry", "wholesale", "content", "mcp"],
+  "endpoints": {
+    "mcp": "https://boxmatecontainers.com.au/api/mcp",
+    "catalog": "https://boxmatecontainers.com.au/shop/",
+    "contact": "https://boxmatecontainers.com.au/contact/",
+    "agent_skills": "https://boxmatecontainers.com.au/.well-known/agent-skills/index.json",
+    "mcp_server_card": "https://boxmatecontainers.com.au/.well-known/mcp/server-card.json",
+    "api_catalog": "https://boxmatecontainers.com.au/.well-known/api-catalog",
+    "llms_txt": "https://boxmatecontainers.com.au/llms.txt"
+  },
+  "currency": "AUD",
+  "minimum_order_usd": "0",
+  "payment_methods": ["bank-transfer", "payid", "credit-card", "crypto-BTC", "crypto-USDT"],
+  "legal": {
+    "age_restriction": "None",
+    "product_type": "Shipping & Storage Containers",
+    "compliance": "ABN 41 635 891 735 (Active GST Registered)"
+  }
+}

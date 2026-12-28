@@ -1,0 +1,26 @@
+{
+  "issuer": "https://boxmatecontainers.com.au",
+  "authorization_endpoint": null,
+  "token_endpoint": null,
+  "jwks_uri": null,
+  "grant_types_supported": [],
+  "response_types_supported": [],
+  "scopes_supported": [],
+  "note": "Box Mate Shipping Containers has no protected APIs. All resources are publicly accessible.",
+  "public_resources": [
+    "https://boxmatecontainers.com.au/shop/",
+    "https://boxmatecontainers.com.au/blog/",
+    "https://boxmatecontainers.com.au/faq/",
+    "https://boxmatecontainers.com.au/wholesale/",
+    "https://boxmatecontainers.com.au/llms.txt",
+    "https://boxmatecontainers.com.au/.well-known/api-catalog",
+    "https://boxmatecontainers.com.au/.well-known/agent-skills/index.json",
+    "https://boxmatecontainers.com.au/.well-known/mcp/server-card.json"
+  ],
+  "agent_auth": {
+    "register_uri": null,
+    "identity_types_supported": ["none"],
+    "credential_types_supported": ["none"],
+    "notes": "No registration required. All content is publicly accessible to agents."
+  }
+}

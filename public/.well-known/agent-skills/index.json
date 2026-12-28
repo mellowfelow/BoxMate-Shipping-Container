@@ -1,0 +1,43 @@
+{
+  "$schema": "https://agentskills.io/schema/v0.2.0/index.json",
+  "name": "Box Mate Shipping Containers",
+  "url": "https://boxmatecontainers.com.au",
+  "description": "Premium Shipping Containers, Custom Conversions & Cold Chain Reefers Across Australia",
+  "skills": [
+    {
+      "name": "search-products",
+      "type": "commerce",
+      "description": "Search shipping containers by size, grade, category, or price (ex. GST)",
+      "url": "https://boxmatecontainers.com.au/api/mcp",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "browse-catalog",
+      "type": "navigation",
+      "description": "Browse full container catalog by category",
+      "url": "https://boxmatecontainers.com.au/shop/",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "order-draft",
+      "type": "commerce",
+      "description": "Create a prefilled container quote draft URL. Human completes.",
+      "url": "https://boxmatecontainers.com.au/api/mcp",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "wholesale-inquiry",
+      "type": "commerce",
+      "description": "Commercial B2B fleet hire & bulk container purchase desk",
+      "url": "https://boxmatecontainers.com.au/wholesale/",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "contact",
+      "type": "support",
+      "description": "Contact Box Mate sales and depot team",
+      "url": "https://boxmatecontainers.com.au/contact/",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ]
+}

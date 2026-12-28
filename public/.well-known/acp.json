@@ -1,0 +1,30 @@
+{
+  "protocol": {
+    "name": "acp",
+    "version": "0.1.0"
+  },
+  "name": "Box Mate Shipping Containers",
+  "description": "Premium Shipping Containers, Custom Conversions & Cold Chain Reefers Across Australia",
+  "api_base_url": "https://boxmatecontainers.com.au",
+  "homepage": "https://boxmatecontainers.com.au",
+  "transports": ["https"],
+  "capabilities": {
+    "services": ["product-catalog", "wholesale", "blog", "faq", "mcp-server"],
+    "ordering": "human-assisted",
+    "payment_methods": ["bank-transfer", "payid", "credit-card", "crypto-BTC", "crypto-USDT"],
+    "currency": "AUD",
+    "minimum_order_usd": "0",
+    "free_shipping_threshold_usd": "0"
+  },
+  "contact": {
+    "whatsapp": "https://wa.me/61400000000",
+    "email": "hello@boxmatecontainers.com.au"
+  },
+  "legal": {
+    "age_restriction": "None",
+    "region": "Australia",
+    "ships_to": "Australia Nationwide (Direct depot tilt-tray & side-loader logistics)",
+    "product_type": "Shipping & Storage Containers",
+    "compliance": "ABN 41 635 891 735 (Active GST Registered)"
+  }
+}

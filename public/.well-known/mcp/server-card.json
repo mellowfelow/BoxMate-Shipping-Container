@@ -1,0 +1,100 @@
+{
+  "$schema": "https://modelcontextprotocol.io/schemas/server-card/v1.json",
+  "serverInfo": {
+    "name": "Box Mate Shipping Containers",
+    "version": "1.0.0",
+    "description": "Premium Shipping Containers, Custom Conversions & Cold Chain Reefers Across Australia",
+    "homepage": "https://boxmatecontainers.com.au",
+    "contact": {
+      "email": "hello@boxmatecontainers.com.au",
+      "whatsapp": "+61400000000"
+    }
+  },
+  "transport": {
+    "type": "streamable-http",
+    "endpoint": "https://boxmatecontainers.com.au/api/mcp"
+  },
+  "capabilities": {
+    "tools": [
+      {
+        "name": "search_products",
+        "description": "Search shipping containers by keyword, category, max_price (prices in AUD ex. GST)",
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "query": { "type": "string" },
+            "category": { "type": "string" },
+            "max_price": { "type": "number" }
+          }
+        }
+      },
+      {
+        "name": "get_product",
+        "description": "Get full container details, dimensions, payload, and condition grade by slug",
+        "inputSchema": {
+          "type": "object",
+          "required": ["slug"],
+          "properties": {
+            "slug": { "type": "string" }
+          }
+        }
+      },
+      {
+        "name": "list_categories",
+        "description": "List all container categories (standard, reefers, site offices, specialized)",
+        "inputSchema": {
+          "type": "object",
+          "properties": {}
+        }
+      },
+      {
+        "name": "get_policies",
+        "description": "Get depot location, transport delivery options, GST, and payment terms",
+        "inputSchema": {
+          "type": "object",
+          "properties": {}
+        }
+      },
+      {
+        "name": "create_order_draft",
+        "description": "Create a prefilled order draft URL for human review. Never captures payment.",
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "items": { "type": "array" },
+            "notes": { "type": "string" }
+          }
+        }
+      }
+    ],
+    "resources": [
+      {
+        "name": "product-catalog",
+        "description": "Full shipping container catalog",
+        "uri": "https://boxmatecontainers.com.au/shop/"
+      },
+      {
+        "name": "wholesale",
+        "description": "Commercial B2B fleet hire & bulk orders",
+        "uri": "https://boxmatecontainers.com.au/wholesale/"
+      },
+      {
+        "name": "blog",
+        "description": "Container grading and clearance guides",
+        "uri": "https://boxmatecontainers.com.au/blog/"
+      }
+    ],
+    "commerce": {
+      "ordering": "human-assisted-whatsapp-or-form",
+      "payment": ["bank-transfer", "payid", "credit-card", "crypto-BTC", "crypto-USDT"],
+      "currency": "AUD",
+      "minimumOrder": "0",
+      "freeShipping": "Quote based transport"
+    }
+  },
+  "legal": {
+    "ageRestriction": "None",
+    "productType": "Shipping & Storage Containers",
+    "compliance": "Active GST Registered (ABN 41 635 891 735)"
+  }
+}

@@ -1,0 +1,32 @@
+# Box Mate Shipping Containers
+
+> Shipping Containers for Sale Australia — Brand New & Used 10ft, 20ft, 40ft & High Cube Containers, Architectural Container Homes, and Container Swimming Pools.
+
+Box Mate Shipping Containers (SHIPPING CONTAINERS PTY LTD, ABN 41 635 891 735) is an Australian-owned supplier of new single-trip and used cargo-worthy shipping containers for sale across Australia, including 20ft and 40ft High Cube containers, turnkey architectural container homes, container swimming pools, refrigerated reefers, and custom modifications. Direct dispatch via tilt-tray, side-loader, and crane truck from Brisbane QLD 4121 to QLD, NSW, VIC, SA, WA, NT, and TAS.
+
+## Key Facts & Ordering
+- **Primary Keyword:** shipping containers for sale
+- **Legal Entity:** SHIPPING CONTAINERS PTY LTD
+- **ABN:** 41 635 891 735 (Active from 30 Aug 2019 — Verified on ABR: https://abr.business.gov.au/ABN/View?id=41635891735)
+- **Main Location:** Brisbane, QLD 4121, Australia
+- **Price Display:** All listed prices in AUD including 10% Australian GST
+- **Conditions Available:** Brand New (Single Trip) and Used (Cargo Worthy) selectable across container sizes & types
+- **Hotline:** 1300 269 628
+- **WhatsApp:** +61400000000
+- **Email:** sales@boxmatecontainers.com.au
+- **Payment Methods:** EFT Bank Transfer, PayID (2% discount), Credit Card, Bitcoin / USDT (2% discount)
+
+## Core Categories
+- [Container Homes](https://boxmatecontainers.com.au/shop/container-homes/): Architectural 20ft studio container homes, 40ft High Cube residences, and expandable granny flats built for Australian living.
+- [High Cube Containers](https://boxmatecontainers.com.au/shop/high-cube-containers/): 20ft and 40ft High Cube (2.90m tall) shipping containers for sale in Brand New or Used condition, including High Cube side-opening and reefer units.
+- [Container Swimming Pools](https://boxmatecontainers.com.au/shop/container-pools/): Plug-and-play architectural Corten steel container plunge and lap pools in 10ft, 20ft, and 40ft sizes.
+- [Standard Storage Containers](https://boxmatecontainers.com.au/shop/standard-containers/): 10ft, 20ft, and 40ft General Purpose shipping containers for sale in Brand New Single Trip or Used Cargo Worthy condition.
+- [Refrigerated & Insulated Reefers](https://boxmatecontainers.com.au/shop/refrigerated-insulated/): Food-grade 20ft and 40ft High Cube cold chain reefers (-30°C to +30°C).
+- [Site Offices & Custom Modifications](https://boxmatecontainers.com.au/shop/site-offices-modifications/): Turnkey insulated site offices and bespoke Brisbane container modifications.
+- [Specialized Containers](https://boxmatecontainers.com.au/shop/specialized-containers/): 20ft and 40ft High Cube full side-opening containers and specialist builds.
+
+## Optional Resources
+- [API Catalog](https://boxmatecontainers.com.au/.well-known/api-catalog): Linkset JSON API catalogue.
+- [Agent Skills Index](https://boxmatecontainers.com.au/.well-known/agent-skills/index.json): Agent skills specification.
+- [MCP Server Card](https://boxmatecontainers.com.au/.well-known/mcp/server-card.json): MCP Streamable HTTP server declaration.
+- [Auth Specification](https://boxmatecontainers.com.au/auth.md): No-authentication public access protocol.

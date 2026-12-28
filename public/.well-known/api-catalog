@@ -1,0 +1,40 @@
+{
+  "linkset": [
+    {
+      "anchor": "https://boxmatecontainers.com.au/",
+      "https://www.iana.org/assignments/link-relations/service-doc": [{ "href": "https://boxmatecontainers.com.au/faq/" }],
+      "title": "Box Mate Shipping Containers — Premium Containers & Custom Conversions"
+    },
+    {
+      "anchor": "https://boxmatecontainers.com.au/shop/",
+      "type": "text/html",
+      "title": "Box Mate Container Catalog (Ex. GST)"
+    },
+    {
+      "anchor": "https://boxmatecontainers.com.au/wholesale/",
+      "type": "text/html",
+      "title": "Box Mate Commercial & B2B Fleet Hire"
+    },
+    {
+      "anchor": "https://boxmatecontainers.com.au/api/products",
+      "type": "application/json",
+      "title": "Box Mate Container Products API"
+    },
+    {
+      "anchor": "https://boxmatecontainers.com.au/api/categories",
+      "type": "application/json",
+      "title": "Box Mate Categories API"
+    },
+    {
+      "anchor": "https://boxmatecontainers.com.au/api/search",
+      "type": "application/json",
+      "title": "Box Mate Search API"
+    },
+    {
+      "anchor": "https://boxmatecontainers.com.au/api/mcp",
+      "type": "application/json",
+      "https://www.iana.org/assignments/link-relations/service-desc": [{ "href": "https://boxmatecontainers.com.au/.well-known/mcp/server-card.json" }],
+      "title": "Box Mate MCP Streamable Server"
+    }
+  ]
+}
