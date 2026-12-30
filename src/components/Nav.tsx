@@ -2,10 +2,70 @@
 
 import { useState } from 'react';
 import Link from 'next/link';
-import { ChevronDown, Menu, X, ShoppingBag, Scale } from 'lucide-react';
-import { SITE, CATEGORIES } from '@/config/site';
+import { ChevronDown, Menu, X, ShoppingBag, Scale, ArrowRight } from 'lucide-react';
+import { SITE, CATEGORIES, PRODUCTS } from '@/config/site';
 import { useCart } from './CartContext';
 import BrandLogo from './BrandLogo';
+
+interface ShopSubLink {
+  label: string;
+  href: string;
+}
+
+function getCategorySubLinks(categorySlug: string): ShopSubLink[] {
+  const directProducts = PRODUCTS.filter((p) => p.category === categorySlug).map((p) => ({
+    label: p.name
+      .replace(/ Shipping Container$/i, '')
+      .replace(/ Container$/i, ''),
+    href: `/shop/${p.category}/${p.slug}/`,
+  }));
+
+  if (categorySlug === 'site-offices-modifications') {
+    return [
+      ...directProducts,
+      {
+        label: 'Custom Modifications Studio',
+        href: '/shop/site-offices-modifications/#custom-builder',
+      },
+    ];
+  }
+
+  if (categorySlug === 'refrigerated-reefers') {
+    const hcReefer = PRODUCTS.find(
+      (p) => p.slug === '40ft-high-cube-refrigerated-reefer-container'
+    );
+    return [
+      ...directProducts,
+      ...(hcReefer
+        ? [
+            {
+              label: '40ft High Cube Reefer',
+              href: `/shop/${hcReefer.category}/${hcReefer.slug}/`,
+            },
+          ]
+        : []),
+    ];
+  }
+
+  if (categorySlug === 'side-opening-specialized') {
+    const hcSide = PRODUCTS.find(
+      (p) => p.slug === '40ft-high-cube-side-opening-container'
+    );
+    return [
+      ...directProducts,
+      ...(hcSide
+        ? [
+            {
+              label: '40ft High Cube Side-Opening',
+              href: `/shop/${hcSide.category}/${hcSide.slug}/`,
+            },
+          ]
+        : []),
+    ];
+  }
+
+  return directProducts;
+}
 
 export default function Nav({
   cartCount: propCartCount,
@@ -17,6 +77,7 @@ export default function Nav({
   const { totalCount, openCart, compareList, openCompare } = useCart();
   const [mobileOpen, setMobileOpen] = useState(false);
   const [shopOpen, setShopOpen] = useState(false);
+  const [mobileExpandedCat, setMobileExpandedCat] = useState<string | null>(null);
 
   const count = propCartCount !== undefined ? propCartCount : totalCount;
   const handleOpenCart = propOpenCart || openCart;
@@ -29,8 +90,8 @@ export default function Nav({
           <BrandLogo variant="light" />
         </Link>
 
-        {/* Zone 2: Single-Line Navigation (Excludes FAQ & Contact; Custom Modifications in Shop dropdown) */}
-        <nav className="hidden lg:flex items-center gap-8" aria-label="Primary Navigation">
+        {/* Zone 2: Primary Navigation — Only Shop (with categories & subs), About, Contact, Commercial */}
+        <nav className="hidden lg:flex items-center gap-9" aria-label="Primary Navigation">
           <div
             className="relative"
             onMouseEnter={() => setShopOpen(true)}
@@ -39,65 +100,86 @@ export default function Nav({
             <button
               type="button"
               onClick={() => setShopOpen((prev) => !prev)}
+              aria-expanded={shopOpen}
               className="inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-[0.16em] text-[#141C18] hover:text-[#A67C52] transition-colors py-3 cursor-pointer whitespace-nowrap"
             >
               <span>Shop</span>
-              <ChevronDown className="w-3.5 h-3.5" />
+              <ChevronDown
+                className={`w-3.5 h-3.5 transition-transform duration-200 ${
+                  shopOpen ? 'rotate-180 text-[#A67C52]' : ''
+                }`}
+              />
             </button>
 
             {shopOpen && (
-              <div className="absolute left-0 top-full pt-1 w-72 z-50">
-                <div className="bg-white border border-[#E4E0D6] shadow-xl py-2">
-                  <Link
-                    href="/shop/"
-                    onClick={() => setShopOpen(false)}
-                    className="block px-5 py-2.5 text-xs font-semibold uppercase tracking-[0.14em] text-[#141C18] hover:bg-[#F7F6F2] hover:text-[#A67C52] border-b border-[#EFECE4]"
-                  >
-                    All Containers &amp; Builds
-                  </Link>
-                  {CATEGORIES.map((cat) => (
+              <div className="absolute left-1/2 -translate-x-1/2 top-full pt-1 w-[760px] max-w-[92vw] z-50">
+                <div className="bg-white border border-[#E4E0D6] shadow-2xl">
+                  {/* Top Bar Inside Dropdown */}
+                  <div className="px-6 py-3.5 bg-[#FAF9F5] border-b border-[#E4E0D6] flex items-center justify-between gap-4">
                     <Link
-                      key={cat.slug}
-                      href={`/shop/${cat.slug}/`}
+                      href="/shop/"
                       onClick={() => setShopOpen(false)}
-                      className="block px-5 py-2.5 hover:bg-[#F7F6F2] transition-colors"
+                      className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.15em] text-[#141C18] hover:text-[#A67C52] transition-colors"
                     >
-                      <div className="text-sm font-medium text-[#141C18]">{cat.name}</div>
+                      <span>All Shipping Containers for Sale ({PRODUCTS.length})</span>
+                      <ArrowRight className="w-3.5 h-3.5" />
                     </Link>
-                  ))}
-                  <Link
-                    href="/shop/site-offices-modifications/#custom-builder"
-                    onClick={() => setShopOpen(false)}
-                    className="block px-5 py-2.5 border-t border-[#EFECE4] hover:bg-[#F7F6F2] transition-colors"
-                  >
-                    <div className="text-xs font-semibold uppercase tracking-[0.14em] text-[#A67C52]">
+                    <Link
+                      href="/shop/site-offices-modifications/#custom-builder"
+                      onClick={() => setShopOpen(false)}
+                      className="text-xs font-semibold uppercase tracking-[0.14em] text-[#A67C52] hover:text-[#141C18] transition-colors"
+                    >
                       Custom Modifications Studio &rarr;
-                    </div>
-                  </Link>
+                    </Link>
+                  </div>
+
+                  {/* Categories & Subcategories Grid */}
+                  <div className="p-6 grid grid-cols-3 gap-x-7 gap-y-6">
+                    {CATEGORIES.map((cat) => {
+                      const subLinks = getCategorySubLinks(cat.slug);
+                      return (
+                        <div key={cat.slug} className="space-y-2">
+                          <Link
+                            href={`/shop/${cat.slug}/`}
+                            onClick={() => setShopOpen(false)}
+                            className="block text-xs font-semibold uppercase tracking-[0.14em] text-[#141C18] hover:text-[#A67C52] pb-1.5 border-b border-[#EFECE4] transition-colors"
+                          >
+                            {cat.name}
+                          </Link>
+                          <ul className="space-y-1.5 pt-0.5">
+                            {subLinks.map((sub) => (
+                              <li key={sub.href}>
+                                <Link
+                                  href={sub.href}
+                                  onClick={() => setShopOpen(false)}
+                                  className="block text-[13px] text-[#4A544F] hover:text-[#A67C52] transition-colors leading-snug"
+                                >
+                                  {sub.label}
+                                </Link>
+                              </li>
+                            ))}
+                          </ul>
+                        </div>
+                      );
+                    })}
+                  </div>
                 </div>
               </div>
             )}
           </div>
 
           <Link
-            href="/shop/high-cube-containers/"
+            href="/about/"
             className="text-xs font-semibold uppercase tracking-[0.16em] text-[#141C18] hover:text-[#A67C52] transition-colors whitespace-nowrap"
           >
-            High Cube
+            About
           </Link>
 
           <Link
-            href="/shop/container-homes/"
+            href="/contact/"
             className="text-xs font-semibold uppercase tracking-[0.16em] text-[#141C18] hover:text-[#A67C52] transition-colors whitespace-nowrap"
           >
-            Container Homes
-          </Link>
-
-          <Link
-            href="/shop/container-pools/"
-            className="text-xs font-semibold uppercase tracking-[0.16em] text-[#141C18] hover:text-[#A67C52] transition-colors whitespace-nowrap"
-          >
-            Container Pools
+            Contact
           </Link>
 
           <Link
@@ -106,16 +188,9 @@ export default function Nav({
           >
             Commercial
           </Link>
-
-          <Link
-            href="/about/"
-            className="text-xs font-semibold uppercase tracking-[0.16em] text-[#141C18] hover:text-[#A67C52] transition-colors whitespace-nowrap"
-          >
-            About
-          </Link>
         </nav>
 
-        {/* Zone 3: Single Primary Action */}
+        {/* Zone 3: Quote Cart Action */}
         <div className="flex items-center gap-3">
           {compareList.length > 0 && (
             <button
@@ -151,53 +226,93 @@ export default function Nav({
         </div>
       </div>
 
-      {/* Mobile Menu */}
+      {/* Mobile Menu — Shop (categories + expandable subs), About, Contact, Commercial */}
       {mobileOpen && (
-        <div className="lg:hidden bg-white border-t border-[#E4E0D6] px-6 py-6 space-y-5">
-          <div className="space-y-3">
-            <div className="text-[11px] font-semibold uppercase tracking-[0.18em] text-[#A67C52]">
-              Shop Collections
-            </div>
-            <Link
-              href="/shop/"
-              onClick={() => setMobileOpen(false)}
-              className="block text-base font-medium text-[#141C18]"
-            >
-              All Containers
-            </Link>
-            {CATEGORIES.map((cat) => (
+        <div className="lg:hidden bg-white border-t border-[#E4E0D6] px-6 py-6 space-y-5 max-h-[82vh] overflow-y-auto">
+          <div className="space-y-2.5">
+            <div className="flex items-center justify-between">
+              <span className="text-[11px] font-semibold uppercase tracking-[0.18em] text-[#A67C52]">
+                Shop
+              </span>
               <Link
-                key={cat.slug}
-                href={`/shop/${cat.slug}/`}
+                href="/shop/"
                 onClick={() => setMobileOpen(false)}
-                className="block text-sm text-[#4A544F] pl-2"
+                className="text-xs font-semibold text-[#141C18] hover:text-[#A67C52]"
               >
-                {cat.name}
+                View All ({PRODUCTS.length}) &rarr;
               </Link>
-            ))}
-            <Link
-              href="/shop/site-offices-modifications/#custom-builder"
-              onClick={() => setMobileOpen(false)}
-              className="block text-sm font-medium text-[#A67C52] pl-2"
-            >
-              Custom Modifications Studio
-            </Link>
+            </div>
+
+            <div className="divide-y divide-[#EFECE4] border-y border-[#EFECE4]">
+              {CATEGORIES.map((cat) => {
+                const subLinks = getCategorySubLinks(cat.slug);
+                const isExpanded = mobileExpandedCat === cat.slug;
+                return (
+                  <div key={cat.slug} className="py-2.5">
+                    <div className="flex items-center justify-between gap-2">
+                      <Link
+                        href={`/shop/${cat.slug}/`}
+                        onClick={() => setMobileOpen(false)}
+                        className="text-sm font-medium text-[#141C18] hover:text-[#A67C52]"
+                      >
+                        {cat.name}
+                      </Link>
+                      <button
+                        type="button"
+                        onClick={() =>
+                          setMobileExpandedCat(isExpanded ? null : cat.slug)
+                        }
+                        aria-label={`Toggle ${cat.name} subcategories`}
+                        className="p-1 text-[#5E6762] hover:text-[#141C18] cursor-pointer"
+                      >
+                        <ChevronDown
+                          className={`w-4 h-4 transition-transform ${
+                            isExpanded ? 'rotate-180 text-[#A67C52]' : ''
+                          }`}
+                        />
+                      </button>
+                    </div>
+                    {isExpanded && (
+                      <div className="mt-2 pl-3 border-l border-[#E4E0D6] space-y-1.5">
+                        {subLinks.map((sub) => (
+                          <Link
+                            key={sub.href}
+                            href={sub.href}
+                            onClick={() => setMobileOpen(false)}
+                            className="block text-xs text-[#4A544F] hover:text-[#A67C52] py-0.5"
+                          >
+                            {sub.label}
+                          </Link>
+                        ))}
+                      </div>
+                    )}
+                  </div>
+                );
+              })}
+            </div>
           </div>
 
-          <div className="pt-4 border-t border-[#EFECE4] flex flex-col gap-3">
-            <Link
-              href="/wholesale/"
-              onClick={() => setMobileOpen(false)}
-              className="text-sm font-semibold uppercase tracking-[0.14em] text-[#141C18]"
-            >
-              Commercial &amp; Wholesale
-            </Link>
+          <div className="flex flex-col gap-3.5 pt-1">
             <Link
               href="/about/"
               onClick={() => setMobileOpen(false)}
-              className="text-sm font-semibold uppercase tracking-[0.14em] text-[#141C18]"
+              className="text-sm font-semibold uppercase tracking-[0.14em] text-[#141C18] hover:text-[#A67C52]"
             >
-              About Box Mate
+              About
+            </Link>
+            <Link
+              href="/contact/"
+              onClick={() => setMobileOpen(false)}
+              className="text-sm font-semibold uppercase tracking-[0.14em] text-[#141C18] hover:text-[#A67C52]"
+            >
+              Contact
+            </Link>
+            <Link
+              href="/wholesale/"
+              onClick={() => setMobileOpen(false)}
+              className="text-sm font-semibold uppercase tracking-[0.14em] text-[#141C18] hover:text-[#A67C52]"
+            >
+              Commercial
             </Link>
           </div>
         </div>
