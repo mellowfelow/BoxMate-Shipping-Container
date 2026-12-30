@@ -21,9 +21,9 @@ Box Mate Shipping Containers (SHIPPING CONTAINERS PTY LTD, ABN 41 635 891 735) i
 - [High Cube Containers](https://boxmatecontainers.com.au/shop/high-cube-containers/): 20ft and 40ft High Cube (2.90m tall) shipping containers for sale in Brand New or Used condition, including High Cube side-opening and reefer units.
 - [Container Swimming Pools](https://boxmatecontainers.com.au/shop/container-pools/): Plug-and-play architectural Corten steel container plunge and lap pools in 10ft, 20ft, and 40ft sizes.
 - [Standard Storage Containers](https://boxmatecontainers.com.au/shop/standard-containers/): 10ft, 20ft, and 40ft General Purpose shipping containers for sale in Brand New Single Trip or Used Cargo Worthy condition.
-- [Refrigerated & Insulated Reefers](https://boxmatecontainers.com.au/shop/refrigerated-insulated/): Food-grade 20ft and 40ft High Cube cold chain reefers (-30°C to +30°C).
-- [Site Offices & Custom Modifications](https://boxmatecontainers.com.au/shop/site-offices-modifications/): Turnkey insulated site offices and bespoke Brisbane container modifications.
-- [Specialized Containers](https://boxmatecontainers.com.au/shop/specialized-containers/): 20ft and 40ft High Cube full side-opening containers and specialist builds.
+- [Reefers, Insulated & NOR](https://boxmatecontainers.com.au/shop/refrigerated-reefers/): Operational 20ft & 40ft High Cube refrigerated reefers (-30°C to +30°C), thermal insulated containers, and Non-Operating Reefers (NOR).
+- [Site Offices & Custom Modifications](https://boxmatecontainers.com.au/shop/site-offices-modifications/): Turnkey insulated site offices and bespoke Brisbane container modifications with custom floor-plan studio.
+- [Flat Rack, Open Top & Side-Opening](https://boxmatecontainers.com.au/shop/side-opening-specialized/): 20ft & 40ft collapsible Flat Racks, crane-loadable Open Top containers with tarpaulins, and full bi-fold Side-Opening containers.
 
 ## Optional Resources
 - [API Catalog](https://boxmatecontainers.com.au/.well-known/api-catalog): Linkset JSON API catalogue.

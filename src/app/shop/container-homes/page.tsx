@@ -5,13 +5,14 @@ import Footer from '@/components/Footer';
 import ChatHub from '@/components/ChatHub';
 import SmartImage from '@/components/SmartImage';
 import ProductCard from '@/components/ProductCard';
+import CustomPlanStudio from '@/components/CustomPlanStudio';
 import JsonLd, { getBreadcrumbJsonLd } from '@/components/JsonLd';
 import { PRODUCTS, SITE } from '@/config/site';
 
 export const metadata = {
-  title: 'Shipping Container Homes for Sale Australia (20ft, 40ft & Expandable)',
+  title: 'Shipping Container Homes for Sale Australia (20ft, 40ft & Custom Plans)',
   description:
-    'Architectural 20ft studio container homes, 40ft high-cube residences, and expandable 37m²–74m² granny flats built for Australian living. GST-inclusive pricing with nationwide Brisbane QLD delivery.',
+    'Architectural 20ft studio container homes, 40ft high-cube residences, expandable 37m²–74m² granny flats, and custom architectural container home builds. GST-inclusive pricing with Brisbane QLD dispatch.',
   alternates: {
     canonical: `https://${SITE.domain}/shop/container-homes/`,
   },
@@ -52,9 +53,18 @@ export default function ContainerHomesPage() {
 
               <p className="text-base text-[#D3CFC3] leading-relaxed">
                 From serene 20ft backyard studios to expansive 74m² three-bedroom expandable
-                residences—precision-finished with thermal insulation, commercial glazing, and
-                Australian 240V electrical &amp; plumbing provisions.
+                residences—choose a turnkey architectural build or submit your own custom floor
+                plan and exact dimensions below.
               </p>
+
+              <div className="pt-2">
+                <a
+                  href="#custom-plan-studio"
+                  className="inline-flex items-center gap-2 bg-[#A67C52] hover:bg-[#B88B5E] text-white text-xs font-semibold uppercase tracking-[0.16em] px-6 py-3.5 transition-colors"
+                >
+                  <span>Input Custom Home Plans &amp; Dimensions &darr;</span>
+                </a>
+              </div>
             </div>
 
             <div className="lg:col-span-6">
@@ -69,8 +79,8 @@ export default function ContainerHomesPage() {
           </div>
         </section>
 
-        {/* Models Grid */}
-        <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 lg:py-20 space-y-14">
+        {/* Models Grid, Matrix & Custom Architectural Plans Studio */}
+        <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 lg:py-20 space-y-16">
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
             {homes.map((home) => (
               <ProductCard key={home.id} product={home} />
@@ -120,6 +130,9 @@ export default function ContainerHomesPage() {
               </table>
             </div>
           </div>
+
+          {/* Custom Architectural Home Plans & Dimensions Studio */}
+          <CustomPlanStudio defaultMode="home" sectionId="custom-plan-studio" />
         </section>
       </main>
 

@@ -211,7 +211,7 @@ export async function POST(req: NextRequest) {
       });
     }
 
-    // 2. CONTACT / WHOLESALE / CUSTOM MODIFICATION ENQUIRY SUBMISSION
+    // 2. CONTACT / WHOLESALE / CUSTOM PLAN & MODIFICATION ENQUIRY SUBMISSION
     const isWholesale = formName === 'wholesale';
     const senderName = String(name || customer?.name || '').trim().slice(0, 120);
     const senderEmail = String(email || customer?.email || '').trim().slice(0, 160);
@@ -222,13 +222,48 @@ export async function POST(req: NextRequest) {
     )
       .trim()
       .slice(0, 160);
-    const senderMessage = String(message || customer?.notes || '').trim().slice(0, 3000);
+    const senderMessage = String(message || customer?.notes || '').trim().slice(0, 4500);
 
     if (!senderName || !senderEmail || !isValidEmail(senderEmail) || !senderMessage) {
       return NextResponse.json(
         { success: false, message: 'Please provide your name, a valid email address, and your enquiry message.' },
         { status: 400 }
       );
+    }
+
+    // Validate optional architectural floor plan attachment
+    let safeAttachment: Enquiry['planAttachment'];
+    if (body.planAttachment && typeof body.planAttachment === 'object') {
+      const allowedTypes = ['application/pdf', 'image/png', 'image/jpeg', 'image/webp'];
+      const rawMime = String(body.planAttachment.mimeType || '');
+      const rawDataUrl = String(body.planAttachment.dataUrl || '');
+      const rawName = String(body.planAttachment.fileName || 'floor-plan')
+        .replace(/[^a-zA-Z0-9._ -]/g, '_')
+        .slice(0, 120);
+      const rawSize = Number(body.planAttachment.sizeBytes) || 0;
+
+      if (
+        allowedTypes.includes(rawMime) &&
+        rawDataUrl.startsWith(`data:${rawMime};base64,`) &&
+        rawSize > 0 &&
+        rawSize <= 4 * 1024 * 1024 &&
+        rawDataUrl.length <= 6 * 1024 * 1024
+      ) {
+        safeAttachment = {
+          fileName: rawName,
+          mimeType: rawMime,
+          sizeBytes: rawSize,
+          dataUrl: rawDataUrl,
+        };
+      }
+    }
+
+    let safePlanLink: string | undefined;
+    if (typeof body.planLink === 'string' && body.planLink.trim()) {
+      const candidate = body.planLink.trim().slice(0, 500);
+      if (/^https?:\/\//i.test(candidate)) {
+        safePlanLink = candidate;
+      }
     }
 
     const enqId = generateRandomRef('ENQ');
@@ -242,6 +277,8 @@ export async function POST(req: NextRequest) {
       company: senderCompany,
       subject: senderSubject,
       message: senderMessage,
+      planAttachment: safeAttachment,
+      planLink: safePlanLink,
       status: 'new',
     };
 
@@ -262,6 +299,8 @@ export async function POST(req: NextRequest) {
           <strong>Phone:</strong> ${escapeHtml(senderPhone || 'Not provided')}<br>
           ${senderCompany ? `<strong>Company:</strong> ${escapeHtml(senderCompany)}<br>` : ''}
           <strong>Subject:</strong> ${escapeHtml(senderSubject)}
+          ${safeAttachment ? `<br><strong>Attached Floor Plan:</strong> ${escapeHtml(safeAttachment.fileName)} (${Math.max(1, Math.round(safeAttachment.sizeBytes / 1024))} KB — viewable in Reply Portal)` : ''}
+          ${safePlanLink ? `<br><strong>External Plan Link:</strong> <a href="${escapeHtml(safePlanLink)}">${escapeHtml(safePlanLink)}</a>` : ''}
         </div>
         <div style="background-color:#F4F3EE; border-top:3px solid ${REPLY.brand.primary}; padding:14px; border-radius:6px; white-space:pre-wrap; font-size:14px;">
           ${escapeHtml(senderMessage)}

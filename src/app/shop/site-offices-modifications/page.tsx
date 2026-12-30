@@ -5,14 +5,14 @@ import Footer from '@/components/Footer';
 import ChatHub from '@/components/ChatHub';
 import SmartImage from '@/components/SmartImage';
 import ProductCard from '@/components/ProductCard';
-import CustomModificationBuilder from '@/components/CustomModificationBuilder';
+import CustomPlanStudio from '@/components/CustomPlanStudio';
 import JsonLd, { getBreadcrumbJsonLd } from '@/components/JsonLd';
 import { PRODUCTS, SITE } from '@/config/site';
 
 export const metadata = {
   title: 'Site Offices & Custom Modified Shipping Containers Australia',
   description:
-    'Architectural 20ft container site offices and bespoke shipping container modifications engineered in Brisbane QLD 4121. Configure your custom specification online.',
+    'Architectural 20ft & 40ft container site offices, custom office layouts, and bespoke shipping container modifications engineered in Brisbane QLD 4121. Upload your floor plan or enter custom dimensions online.',
   alternates: {
     canonical: `https://${SITE.domain}/shop/site-offices-modifications/`,
   },
@@ -20,7 +20,7 @@ export const metadata = {
 
 export default function SiteOfficesModificationsPage() {
   const officeProducts = PRODUCTS.filter(
-    (p) => p.category === 'site-offices-modifications' || p.category === 'side-opening-specialized'
+    (p) => p.category === 'site-offices-modifications' || p.slug.includes('side-opening')
   );
 
   const breadcrumbs = [
@@ -56,10 +56,19 @@ export default function SiteOfficesModificationsPage() {
               </h1>
 
               <p className="text-base text-[#D3CFC3] leading-relaxed">
-                Turnkey insulated commercial site offices ready to plug in on delivery—or design
-                your own architectural container build directly below with our Brisbane QLD 4121
-                modification workshop.
+                Turnkey insulated commercial site offices ready to plug in on delivery—or specify
+                your exact office dimensions, workstations, boardrooms, and upload your floor plan
+                directly below.
               </p>
+
+              <div className="pt-2">
+                <a
+                  href="#custom-builder"
+                  className="inline-flex items-center gap-2 bg-[#A67C52] hover:bg-[#B88B5E] text-white text-xs font-semibold uppercase tracking-[0.16em] px-6 py-3.5 transition-colors"
+                >
+                  <span>Specify Custom Office Plans &amp; Dimensions &darr;</span>
+                </a>
+              </div>
             </div>
 
             <div className="lg:col-span-6">
@@ -92,7 +101,7 @@ export default function SiteOfficesModificationsPage() {
             </div>
           </div>
 
-          <CustomModificationBuilder />
+          <CustomPlanStudio defaultMode="office" sectionId="custom-builder" />
         </section>
       </main>
 

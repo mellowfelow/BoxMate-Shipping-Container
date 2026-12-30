@@ -88,10 +88,10 @@ export default function Footer() {
               </li>
               <li>
                 <Link
-                  href="/shop/site-offices-modifications/#custom-builder"
+                  href="/custom-plans/"
                   className="text-[#B7B2A5] hover:text-white transition-colors"
                 >
-                  Custom Modifications
+                  Custom Plans &amp; 3D Studio
                 </Link>
               </li>
               <li>

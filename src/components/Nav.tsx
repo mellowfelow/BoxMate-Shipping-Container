@@ -20,12 +20,22 @@ function getCategorySubLinks(categorySlug: string): ShopSubLink[] {
     href: `/shop/${p.category}/${p.slug}/`,
   }));
 
+  if (categorySlug === 'container-homes') {
+    return [
+      ...directProducts,
+      {
+        label: 'Custom Home 2D/3D Plans',
+        href: '/custom-plans/',
+      },
+    ];
+  }
+
   if (categorySlug === 'site-offices-modifications') {
     return [
       ...directProducts,
       {
-        label: 'Custom Modifications Studio',
-        href: '/shop/site-offices-modifications/#custom-builder',
+        label: 'Custom Office 2D/3D Plans',
+        href: '/custom-plans/',
       },
     ];
   }
@@ -97,11 +107,11 @@ export default function Nav({
             onMouseEnter={() => setShopOpen(true)}
             onMouseLeave={() => setShopOpen(false)}
           >
-            <button
-              type="button"
-              onClick={() => setShopOpen((prev) => !prev)}
+            <Link
+              href="/shop/"
+              onClick={() => setShopOpen(false)}
               aria-expanded={shopOpen}
-              className="inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-[0.16em] text-[#141C18] hover:text-[#A67C52] transition-colors py-3 cursor-pointer whitespace-nowrap"
+              className="inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-[0.16em] text-[#141C18] hover:text-[#A67C52] transition-colors py-3 whitespace-nowrap"
             >
               <span>Shop</span>
               <ChevronDown
@@ -109,10 +119,10 @@ export default function Nav({
                   shopOpen ? 'rotate-180 text-[#A67C52]' : ''
                 }`}
               />
-            </button>
+            </Link>
 
             {shopOpen && (
-              <div className="absolute left-1/2 -translate-x-1/2 top-full pt-1 w-[760px] max-w-[92vw] z-50">
+              <div className="absolute left-1/2 -translate-x-1/2 top-full pt-1 w-[840px] max-w-[94vw] z-50">
                 <div className="bg-white border border-[#E4E0D6] shadow-2xl">
                   {/* Top Bar Inside Dropdown */}
                   <div className="px-6 py-3.5 bg-[#FAF9F5] border-b border-[#E4E0D6] flex items-center justify-between gap-4">
@@ -125,11 +135,11 @@ export default function Nav({
                       <ArrowRight className="w-3.5 h-3.5" />
                     </Link>
                     <Link
-                      href="/shop/site-offices-modifications/#custom-builder"
+                      href="/custom-plans/"
                       onClick={() => setShopOpen(false)}
                       className="text-xs font-semibold uppercase tracking-[0.14em] text-[#A67C52] hover:text-[#141C18] transition-colors"
                     >
-                      Custom Modifications Studio &rarr;
+                      Custom 2D/3D Plans Studio &rarr;
                     </Link>
                   </div>
 
@@ -167,6 +177,13 @@ export default function Nav({
               </div>
             )}
           </div>
+
+          <Link
+            href="/custom-plans/"
+            className="text-xs font-semibold uppercase tracking-[0.16em] text-[#141C18] hover:text-[#A67C52] transition-colors whitespace-nowrap"
+          >
+            Custom Plans
+          </Link>
 
           <Link
             href="/about/"
@@ -231,9 +248,13 @@ export default function Nav({
         <div className="lg:hidden bg-white border-t border-[#E4E0D6] px-6 py-6 space-y-5 max-h-[82vh] overflow-y-auto">
           <div className="space-y-2.5">
             <div className="flex items-center justify-between">
-              <span className="text-[11px] font-semibold uppercase tracking-[0.18em] text-[#A67C52]">
+              <Link
+                href="/shop/"
+                onClick={() => setMobileOpen(false)}
+                className="text-[11px] font-semibold uppercase tracking-[0.18em] text-[#A67C52] hover:text-[#141C18]"
+              >
                 Shop
-              </span>
+              </Link>
               <Link
                 href="/shop/"
                 onClick={() => setMobileOpen(false)}
@@ -293,6 +314,13 @@ export default function Nav({
           </div>
 
           <div className="flex flex-col gap-3.5 pt-1">
+            <Link
+              href="/custom-plans/"
+              onClick={() => setMobileOpen(false)}
+              className="text-sm font-semibold uppercase tracking-[0.14em] text-[#A67C52] hover:text-[#141C18]"
+            >
+              Custom Plans &amp; 3D Studio
+            </Link>
             <Link
               href="/about/"
               onClick={() => setMobileOpen(false)}

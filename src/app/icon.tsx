@@ -34,7 +34,6 @@ export default function Icon() {
         }}
       >
         {dataUrl ? (
-          // eslint-disable-next-line @next/next/no-img-element
           <img
             src={dataUrl}
             alt="Box Mate"

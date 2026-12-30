@@ -1,5 +1,12 @@
 import { redis } from './redis';
 
+export interface PlanAttachment {
+  fileName: string;
+  mimeType: string;
+  sizeBytes: number;
+  dataUrl: string;
+}
+
 export interface Enquiry {
   id: string;
   createdAt: string;
@@ -10,6 +17,8 @@ export interface Enquiry {
   company?: string;
   subject?: string;
   message: string;
+  planAttachment?: PlanAttachment;
+  planLink?: string;
   status: 'new' | 'replied';
   reply?: {
     text: string;
