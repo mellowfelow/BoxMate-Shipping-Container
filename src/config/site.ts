@@ -85,7 +85,7 @@ export const SITE = {
   primaryKeyword: 'shipping containers for sale',
   tagline: 'Shipping Containers for Sale Australia - High Cubes, Homes & Pools',
   description:
-    'Shipping containers for sale Australia-wide. New & used 10ft, 20ft, 40ft & High Cube units, homes & pools - Inc. GST with instant delivery quotes.',
+    'Shipping containers for sale across Australia. Buy new and used 10ft, 20ft and 40ft standard and high cube containers, homes, pools and site offices. Prices from $2,090. Free quotes.',
   primaryColor: '#141C18', // Deep Australian Eucalyptus Charcoal
   accentColor: '#A67C52', // Brushed Ochre / Australian Brass
   surfaceColor: '#F7F6F2', // Warm Coastal Limestone
@@ -285,9 +285,9 @@ export const CATEGORIES: Category[] = [
     description:
       'Architectural 20ft studios, 40ft high-cube residences, and expandable granny flats built for Australian living.',
     image: '/images/luxury-container-home.jpg',
-    seoTitle: 'Shipping Container Homes for Sale Australia | Box Mate',
+    seoTitle: 'Container Homes for Sale Australia | Shipping Container Houses | Box Mate',
     seoDescription:
-      'Architectural 20ft & 40ft shipping container homes and expandable granny flats for sale across Australia. GST-inclusive pricing with Brisbane QLD dispatch.',
+      'Buy shipping container homes from studio to 4-bedroom designs. Affordable, architecturally designed container houses. Prices from $24,990 ex GST. Delivered Australia-wide.',
   },
   {
     slug: 'high-cube-containers',
@@ -296,9 +296,9 @@ export const CATEGORIES: Category[] = [
     description:
       'Extra-tall 2.9m (9ft 6in) 20ft and 40ft High Cube ISO containers-305mm extra internal headroom in Brand New or Used Cargo Worthy condition.',
     image: '/images/standard-container.jpg',
-    seoTitle: '20ft & 40ft High Cube Shipping Containers for Sale Australia | Box Mate',
+    seoTitle: 'High Cube Shipping Containers for Sale | 20ft & 40ft | Box Mate',
     seoDescription:
-      'Buy 20ft and 40ft High Cube shipping containers (2.9m extra height) in New or Used Cargo Worthy condition. GST-inclusive pricing with Brisbane QLD dispatch.',
+      'Buy 20ft and 40ft high cube shipping containers with extra height. New and used from $3,490 ex GST. 9ft 6in tall. Australia-wide delivery.',
   },
   {
     slug: 'container-pools',
@@ -307,9 +307,9 @@ export const CATEGORIES: Category[] = [
     description:
       'Turnkey 10ft, 20ft, and 40ft steel shipping container pools engineered with commercial filtration for rapid backyard installation.',
     image: '/images/container-pool.jpg',
-    seoTitle: 'Shipping Container Pools for Sale Australia (10ft, 20ft, 40ft) | Box Mate',
+    seoTitle: 'Container Pools for Sale Australia | Shipping Container Swimming Pools | Box Mate',
     seoDescription:
-      'Buy 10ft plunge, 20ft family, and 40ft lap shipping container swimming pools in Australia. Delivered turnkey from Brisbane QLD 4121.',
+      'Buy shipping container swimming pools installed Australia-wide. Plunge, lap and family pools from $14,990 ex GST. Fully fitted with filtration, heating and lighting.',
   },
   {
     slug: 'standard-containers',
@@ -329,9 +329,9 @@ export const CATEGORIES: Category[] = [
     description:
       'Insulated 20ft and 40ft High Cube commercial site offices and bespoke structural container modifications built to brief.',
     image: '/images/site-office-container.jpg',
-    seoTitle: 'Shipping Container Site Offices & Custom Modifications | Box Mate',
+    seoTitle: 'Container Site Offices for Sale | Shipping Container Modifications | Box Mate',
     seoDescription:
-      'Architectural shipping container site offices and custom modifications engineered in Brisbane QLD for Australian construction and commercial sites.',
+      'Buy portable container site offices and custom modifications for construction, events and business. Office fit-outs, workshops. Prices from $8,990 ex GST. Australia-wide.',
   },
   {
     slug: 'refrigerated-reefers',
@@ -340,9 +340,9 @@ export const CATEGORIES: Category[] = [
     description:
       'Operational 20ft & 40ft refrigerated reefers (-30°C to +30°C), thermal insulated containers, and food-grade Non-Operating Reefers (NOR) in New or Used grades.',
     image: '/images/insulated-nor-container.jpg',
-    seoTitle: 'Refrigerated, Insulated & NOR Shipping Containers for Sale Australia | Box Mate',
+    seoTitle: 'Refrigerated Containers for Sale Australia | Reefer Shipping Containers | Box Mate',
     seoDescription:
-      'Buy 20ft & 40ft refrigerated reefers, insulated shipping containers, and Non-Operating Reefers (NOR) in Australia. GST-inclusive pricing ex Brisbane QLD.',
+      'Buy refrigerated shipping containers and insulated containers. Working reefer units, insulated storage, NOR containers. Prices from $3,790 ex GST. Australia-wide delivery.',
   },
   {
     slug: 'side-opening-specialized',
@@ -351,9 +351,9 @@ export const CATEGORIES: Category[] = [
     description:
       'Collapsible 20ft & 40ft Flat Racks, crane-loadable Open Top containers with tarpaulins, and full bi-fold Side-Opening containers-New or Used.',
     image: '/images/flat-rack-container.jpg',
-    seoTitle: 'Flat Rack, Open Top & Side-Opening Shipping Containers Australia | Box Mate',
+    seoTitle: 'Side Opening Shipping Containers for Sale | Flat Rack & Open Top | Box Mate',
     seoDescription:
-      '20ft & 40ft collapsible Flat Rack, Open Top, and full Side-Opening shipping containers for sale in Australia. New & Used Cargo Worthy Inc. GST.',
+      'Buy side opening, flat rack and open top shipping containers in 20ft and 40ft sizes. Full side access, collapsible frames, open loading. From $6,490 ex GST. Australia-wide.',
   },
 ];
 
@@ -1099,6 +1099,61 @@ export const PRODUCTS: Product[] = [
     },
     featured: false,
   },
+  {
+    id: 'bm-storage-unit',
+    sku: 'BM-ST20-STR',
+    slug: 'shipping-container-storage-unit',
+    name: 'Shipping Container Storage Unit',
+    category: 'standard-containers',
+    price: 2090,
+    defaultCondition: 'used',
+    conditionOptions: [
+      {
+        id: 'new',
+        label: 'Brand New Storage Unit',
+        shortLabel: 'New',
+        price: 3490,
+        note: 'New single-trip container rated for secure on-site storage',
+      },
+      {
+        id: 'used',
+        label: 'Used Cargo Worthy Storage',
+        shortLabel: 'Used',
+        price: 2090,
+        note: 'Inspected cargo-worthy unit ready for immediate storage use',
+      },
+    ],
+    lengthFt: 20,
+    shippingClass: 'standard',
+    condition: 'New / Used Cargo Worthy',
+    size: '20ft (6.1m)',
+    leadTime: '3-7 Business Days',
+    shortDescription:
+      'Secure on-site shipping container storage unit. Weatherproof, lockable steel container ideal for residential, commercial, and farm storage.',
+    description:
+      'Purpose-rated shipping container storage unit for secure on-site storage of tools, equipment, furniture, vehicles, and inventory. Lockable twin cargo doors with security lockbox, weatherproof steel construction, and marine-grade plywood flooring. Available in new single-trip or inspected used cargo-worthy condition.',
+    highlights: [
+      'Weatherproof Corten steel construction - rated for 25+ years outdoor use',
+      'Lockable twin cargo doors with heavy-duty security lockbox',
+      '28mm marine-grade plywood flooring - moisture and vermin resistant',
+      'Wind and water tight certified - protects contents from all weather',
+      'Tilt-tray or side-loader delivery direct to your site',
+      'Choose Brand New ($3,490) or Used Cargo Worthy ($2,090)',
+    ],
+    badge: 'Secure Storage',
+    images: ['/images/standard-container.jpg'],
+    specs: {
+      externalDims: '6,058mm L x 2,438mm W x 2,591mm H',
+      internalDims: '5,898mm L x 2,352mm W x 2,393mm H',
+      tareWeight: '2,230 kg',
+      maxPayload: '21,770 kg',
+      cubicCapacity: '33.2 m3',
+      floorType: '28mm Structural Marine Plywood',
+      material: 'Anti-Corrosive Corten-A Steel',
+      doors: 'Twin End Cargo Doors with Security Lockbox',
+    },
+    featured: false,
+  },
 
   // ============================================
   // SITE OFFICES & CUSTOM BUILDS
@@ -1155,6 +1210,109 @@ export const PRODUCTS: Product[] = [
       doors: 'Commercial Black Aluminium Sliding Glass Door + Personnel Lock',
     },
     featured: true,
+  },
+  {
+    id: 'bm-20-shed',
+    sku: 'BM-SW20-CON',
+    slug: '20ft-container-shed-workshop',
+    name: '20ft Container Shed & Workshop',
+    category: 'site-offices-modifications',
+    price: 8990,
+    defaultCondition: 'new',
+    conditionOptions: [
+      {
+        id: 'new',
+        label: 'Brand New Converted Shed',
+        shortLabel: 'New',
+        price: 8990,
+        note: 'New single-trip shell with full shed conversion and roller door',
+      },
+      {
+        id: 'used',
+        label: 'Used Refurbished Shed',
+        shortLabel: 'Used',
+        price: 6990,
+        note: 'Repainted cargo-worthy shell with full shed conversion',
+      },
+    ],
+    lengthFt: 20,
+    shippingClass: 'standard',
+    condition: 'Brand New / Used Available',
+    size: '20ft (6.1m)',
+    leadTime: '10-15 Business Days (New) / 5-10 Business Days (Used)',
+    shortDescription:
+      '20ft shipping container converted into a fully functional shed or workshop with roller door access, shelving, and power-ready wiring.',
+    description:
+      'Purpose-built 20ft container shed and workshop solution perfect for tools, equipment, hobbies, and garden storage. Features a full-width roller door for drive-in access, heavy-duty steel shelving, LED lighting, and pre-wired power inlet. Weather-sealed and secure with anti-corrosive Corten steel construction.',
+    highlights: [
+      'Full-width roller door for drive-in access to tools and equipment',
+      'Heavy-duty steel shelving system included for organised storage',
+      '15A power inlet pre-wired with LED lighting throughout',
+      'Weatherproof Corten steel - rated for 25+ years outdoor use',
+      'Security lockbox on personnel door for added protection',
+      'Choose Brand New ($8,990) or Used Refurbished ($6,990)',
+    ],
+    badge: 'Workshop Ready',
+    images: ['/images/standard-container.jpg'],
+    specs: {
+      externalDims: '6,058mm L x 2,438mm W x 2,591mm H',
+      internalDims: '5,898mm L x 2,352mm W x 2,393mm H',
+      tareWeight: '2,500 kg',
+      maxPayload: 'Workshop Rated',
+      cubicCapacity: '33.2 m3',
+      floorType: '28mm Structural Marine Plywood',
+      material: 'Anti-Corrosive Corten-A Steel',
+      doors: 'Full-Width Roller Door + Personnel Door with Security Lockbox',
+    },
+    featured: false,
+  },
+  {
+    id: 'bm-20-cafe',
+    sku: 'BM-CK20-HOS',
+    slug: '20ft-container-cafe-kitchen',
+    name: '20ft Container Cafe & Kitchen',
+    category: 'site-offices-modifications',
+    price: 18990,
+    defaultCondition: 'new',
+    conditionOptions: [
+      {
+        id: 'new',
+        label: 'Brand New Hospitality Fit-Out',
+        shortLabel: 'New',
+        price: 18990,
+        note: 'New single-trip shell with commercial hospitality interior',
+      },
+    ],
+    lengthFt: 20,
+    shippingClass: 'standard',
+    condition: 'Brand New Custom Build',
+    size: '20ft (6.1m)',
+    leadTime: '15-25 Business Days',
+    shortDescription:
+      '20ft shipping container converted into a commercial-grade cafe, kitchen, or bar. Fully fitted for hospitality with servery window, stainless steel benchtops, and electrical fit-out.',
+    description:
+      'Turnkey 20ft container cafe and kitchen designed for events, markets, pop-up venues, and permanent hospitality installations. Features a large servery window with awning, commercial stainless steel benchtops, food-grade wall lining, LED lighting, 15A power inlet, and reverse-cycle air conditioning. Built to Australian food safety standards.',
+    highlights: [
+      'Large servery window with fold-out awning for customer-facing service',
+      'Commercial stainless steel benchtops and food-grade wall lining',
+      'Reverse-cycle air conditioning for year-round comfort',
+      '15A power inlet with LED lighting and certified switchboard',
+      'Personnel entry door with commercial lock separate from servery',
+      'Built to Australian food safety and electrical standards',
+    ],
+    badge: 'Hospitality Ready',
+    images: ['/images/site-office-container.jpg'],
+    specs: {
+      externalDims: '6,058mm L x 2,438mm W x 2,591mm H',
+      internalDims: '5,860mm L x 2,260mm W x 2,340mm H',
+      tareWeight: '2,900 kg',
+      maxPayload: 'Commercial Hospitality Rated',
+      cubicCapacity: '14.4 m2 Service Area',
+      floorType: 'Commercial Non-Slip Vinyl',
+      material: 'Corten Steel + Food-Grade Insulated Lining',
+      doors: 'Servery Window with Awning + Personnel Door with Lock',
+    },
+    featured: false,
   },
 
   // ============================================

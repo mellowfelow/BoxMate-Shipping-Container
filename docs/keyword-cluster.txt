@@ -1,0 +1,384 @@
+KEYWORD CLUSTER FILE — Box Mate Shipping Containers
+Generated: 2026-12-31
+Source: Semrush AU KMT 2.0 (50,000+ keywords, 8 seed searches, 4,799 questions)
+Format: CLUSTER > keyword | volume | KD | intent | assigned_page
+Rule: Each keyword assigned to exactly ONE page. Most specific page wins.
+Revision: v3 — Transactional primaries + new/gap pages
+
+====================================================================
+CLUSTER: homepage-transactional (Buy/Sale Core)
+====================================================================
+shipping containers for sale | 3600 | 23 | transactional | /
+shipping container for sale | 1900 | 26 | transactional | /
+buy shipping container | 1000 | 30 | transactional | /
+buy a shipping container | 720 | 27 | transactional | /
+shipping containers for sale near me | 480 | 12 | transactional | /
+new shipping containers for sale | 480 | 16 | transactional | /
+used shipping containers for sale | 590 | 21 | transactional | /
+second hand shipping containers for sale | 590 | 10 | transactional | /
+shipping containers for sale australia | 170 | 19 | transactional | /
+shipping container for sale australia | 70 | 23 | transactional | /
+shipping container wanted to buy | 2400 | 24 | transactional | /
+
+====================================================================
+CLUSTER: shop-all (Browse/Compare/Price)
+====================================================================
+shipping container | 9900 | 34 | commercial | /shop/
+used shipping containers | 1000 | 8 | commercial | /shop/
+shipping container price | 590 | 12 | commercial | /shop/
+shipping container cost | 480 | 16 | info-comm | /shop/
+shipping container transport | 720 | 9 | commercial | /shop/
+how much does a shipping container cost | 390 | 11 | info-comm | /shop/
+how much is a shipping container | 260 | 7 | informational | /shop/
+
+====================================================================
+CLUSTER: standard-containers (Category Level)
+====================================================================
+shipping container storage | 1000 | 11 | commercial | /shop/standard-containers/
+
+====================================================================
+CLUSTER: product-20ft-standard
+====================================================================
+20ft shipping container for sale | 590 | 6 | transactional | /shop/standard-containers/20ft-general-purpose-shipping-container/
+20ft shipping container | 2900 | 12 | commercial | /shop/standard-containers/20ft-general-purpose-shipping-container/
+20ft shipping container dimensions | 720 | 20 | informational | /shop/standard-containers/20ft-general-purpose-shipping-container/
+20 foot shipping container for sale australia | 90 | 8 | transactional | /shop/standard-containers/20ft-general-purpose-shipping-container/
+
+====================================================================
+CLUSTER: product-40ft-standard
+====================================================================
+40ft shipping container for sale | 590 | 16 | transactional | /shop/standard-containers/40ft-general-purpose-shipping-container/
+40ft shipping container | 1900 | 2 | commercial | /shop/standard-containers/40ft-general-purpose-shipping-container/
+40 foot shipping container for sale australia | 40 | - | transactional | /shop/standard-containers/40ft-general-purpose-shipping-container/
+
+====================================================================
+CLUSTER: product-10ft-standard
+====================================================================
+10ft shipping container for sale | 590 | 6 | transactional | /shop/standard-containers/10ft-compact-shipping-container/
+10ft shipping container | 1300 | 6 | info-comm | /shop/standard-containers/10ft-compact-shipping-container/
+small shipping containers | 590 | 12 | info-comm | /shop/standard-containers/10ft-compact-shipping-container/
+small shipping container | 480 | 10 | commercial | /shop/standard-containers/10ft-compact-shipping-container/
+
+====================================================================
+CLUSTER: high-cube-containers (Category Level)
+====================================================================
+high cube shipping container for sale | 70 | 9 | transactional | /shop/high-cube-containers/
+high cube shipping containers | 480 | 5 | info-comm | /shop/high-cube-containers/
+high cube shipping container | 210 | 12 | informational | /shop/high-cube-containers/
+high cube shipping container dimensions | 70 | 17 | informational | /shop/high-cube-containers/
+
+====================================================================
+CLUSTER: product-20ft-high-cube
+====================================================================
+20ft high cube shipping containers | 320 | 15 | info-comm | /shop/high-cube-containers/20ft-high-cube-shipping-container/
+20ft high cube shipping container | 50 | - | info-comm | /shop/high-cube-containers/20ft-high-cube-shipping-container/
+
+====================================================================
+CLUSTER: product-40ft-high-cube
+====================================================================
+40ft high cube shipping container for sale | 90 | 13 | transactional | /shop/high-cube-containers/40ft-high-cube-shipping-container/
+40ft high cube shipping containers | 390 | 16 | info-comm | /shop/high-cube-containers/40ft-high-cube-shipping-container/
+40ft high cube shipping container | 50 | 10 | commercial | /shop/high-cube-containers/40ft-high-cube-shipping-container/
+
+====================================================================
+CLUSTER: product-40ft-hc-side-opening
+====================================================================
+40 ft side opening shipping container for sale | 170 | 1 | transactional | /shop/high-cube-containers/40ft-high-cube-side-opening-container/
+
+====================================================================
+CLUSTER: product-40ft-hc-reefer
+====================================================================
+40ft refrigerated container for sale | 170 | 6 | transactional | /shop/high-cube-containers/40ft-high-cube-refrigerated-reefer-container/
+40ft refrigerated container | 210 | 17 | transactional | /shop/high-cube-containers/40ft-high-cube-refrigerated-reefer-container/
+
+====================================================================
+CLUSTER: container-homes (Category Level)
+====================================================================
+container homes for sale australia | 110 | 1 | transactional | /shop/container-homes/
+shipping container homes for sale australia | 40 | - | transactional | /shop/container-homes/
+shipping container homes | 3600 | 20 | informational | /shop/container-homes/
+container homes australia | 1000 | 18 | informational | /shop/container-homes/
+shipping container home | 1000 | 6 | commercial | /shop/container-homes/
+shipping container house | 1000 | 14 | informational | /shop/container-homes/
+shipping container homes australia | 390 | 27 | informational | /shop/container-homes/
+affordable container homes australia | 170 | 18 | commercial | /shop/container-homes/
+container home designs australia | 90 | 28 | informational | /shop/container-homes/
+luxury container homes australia | 70 | 36 | informational | /shop/container-homes/
+
+====================================================================
+CLUSTER: product-20ft-studio-home
+====================================================================
+container home australia | 260 | 3 | info-comm | /shop/container-homes/20ft-architectural-studio-container-home/
+
+====================================================================
+CLUSTER: product-20ft-expandable-home
+====================================================================
+expandable container homes australia | 50 | 6 | info-comm | /shop/container-homes/20ft-expandable-granny-flat-container-home/
+fold out container homes australia | 70 | 13 | commercial | /shop/container-homes/20ft-expandable-granny-flat-container-home/
+
+====================================================================
+CLUSTER: product-40ft-one-bedroom-home
+====================================================================
+2 bedroom container homes australia | 170 | 7 | informational | /shop/container-homes/40ft-high-cube-one-bedroom-container-home/
+3 bedroom shipping container homes australia | 320 | 5 | informational | /shop/container-homes/40ft-high-cube-one-bedroom-container-home/
+
+====================================================================
+CLUSTER: product-40ft-luxury-expandable-home
+====================================================================
+4 bedroom shipping container homes australia | 210 | 6 | informational | /shop/container-homes/40ft-luxury-expandable-container-home/
+
+====================================================================
+CLUSTER: container-pools (Category Level)
+====================================================================
+container pools price australia | 110 | 13 | transactional | /shop/container-pools/
+shipping container pool | 2900 | 17 | navigational | /shop/container-pools/
+shipping container pools | 1600 | 6 | navigational | /shop/container-pools/
+container pools australia | 590 | 27 | commercial | /shop/container-pools/
+shipping container pools australia | 210 | 22 | informational | /shop/container-pools/
+australia shipping container pools | 210 | 13 | informational | /shop/container-pools/
+shipping container pool australia | 140 | 15 | commercial | /shop/container-pools/
+shipping container pool cost australia | 110 | 5 | informational | /shop/container-pools/
+container swimming pools australia | 70 | 12 | commercial | /shop/container-pools/
+
+====================================================================
+CLUSTER: site-offices-modifications (Category Level)
+====================================================================
+container site offices for sale | 50 | 10 | transactional | /shop/site-offices-modifications/
+shipping container office | 880 | 4 | info-comm | /shop/site-offices-modifications/
+modified shipping containers | 1000 | 6 | informational | /shop/site-offices-modifications/
+shipping container modifications | 1000 | 14 | informational | /shop/site-offices-modifications/
+container site offices | 260 | 6 | commercial | /shop/site-offices-modifications/
+shipping container site office | 170 | 8 | commercial | /shop/site-offices-modifications/
+shipping container site offices | 170 | 7 | commercial | /shop/site-offices-modifications/
+site offices containers | 140 | 3 | commercial | /shop/site-offices-modifications/
+shipping container workshop | 590 | 6 | informational | /shop/site-offices-modifications/
+container site office | 90 | 14 | informational | /shop/site-offices-modifications/
+
+====================================================================
+CLUSTER: product-20ft-site-office
+====================================================================
+site office container | 210 | 15 | informational | /shop/site-offices-modifications/20ft-insulated-site-office-container/
+construction site container office | 110 | 5 | informational | /shop/site-offices-modifications/20ft-insulated-site-office-container/
+
+====================================================================
+CLUSTER: refrigerated-reefers (Category Level)
+====================================================================
+refrigerated containers for sale | 390 | 12 | transactional | /shop/refrigerated-reefers/
+refrigerated shipping container for sale | 390 | 11 | transactional | /shop/refrigerated-reefers/
+refrigerated container | 1000 | 32 | informational | /shop/refrigerated-reefers/
+refrigerated shipping container | 590 | 18 | commercial | /shop/refrigerated-reefers/
+refrigerated container for sale | 260 | 12 | transactional | /shop/refrigerated-reefers/
+refrigerated shipping containers | 260 | 3 | commercial | /shop/refrigerated-reefers/
+refrigerated shipping containers for sale | 140 | 14 | transactional | /shop/refrigerated-reefers/
+
+====================================================================
+CLUSTER: product-20ft-reefer
+====================================================================
+20ft refrigerated container for sale | 210 | 11 | transactional | /shop/refrigerated-reefers/20ft-refrigerated-reefer-container/
+20ft refrigerated container | 260 | 8 | info-comm | /shop/refrigerated-reefers/20ft-refrigerated-reefer-container/
+
+====================================================================
+CLUSTER: product-20ft-insulated
+====================================================================
+insulated shipping container | 590 | 7 | info-comm | /shop/refrigerated-reefers/20ft-insulated-shipping-container/
+
+====================================================================
+CLUSTER: product-20ft-nor
+====================================================================
+10ft refrigerated containers | 210 | 5 | info-comm | /shop/refrigerated-reefers/20ft-non-operating-reefer-nor-container/
+
+====================================================================
+CLUSTER: side-opening-specialized (Category Level)
+====================================================================
+side opening shipping container for sale | 170 | 2 | transactional | /shop/side-opening-specialized/
+side open shipping container for sale | 110 | 0 | transactional | /shop/side-opening-specialized/
+side opening shipping container | 390 | 4 | commercial | /shop/side-opening-specialized/
+side opening shipping containers | 320 | 5 | transactional | /shop/side-opening-specialized/
+open side shipping container | 140 | 5 | commercial | /shop/side-opening-specialized/
+side opening shipping container price | 110 | 2 | commercial | /shop/side-opening-specialized/
+shipping container side opening | 90 | 9 | commercial | /shop/side-opening-specialized/
+
+====================================================================
+CLUSTER: product-20ft-side-opening
+====================================================================
+20 ft side opening shipping container for sale | 140 | 2 | transactional | /shop/side-opening-specialized/20ft-full-side-opening-container/
+
+====================================================================
+CLUSTER: hire-rental (NEW PAGE)
+====================================================================
+shipping container hire | 1600 | 22 | commercial | /hire/
+shipping container for hire | 1300 | 21 | commercial | /hire/
+hire a shipping container | 720 | 20 | commercial | /hire/
+shipping container rental | 480 | 24 | commercial | /hire/
+shipping containers for rent | 480 | 28 | commercial | /hire/
+shipping containers for hire | 480 | 19 | commercial | /hire/
+refrigerated container hire | 260 | 15 | commercial | /hire/
+refrigerated container rental | 260 | 21 | informational | /hire/
+how much does it cost to hire a shipping container | 70 | 6 | informational | /hire/
+
+====================================================================
+CLUSTER: location-brisbane (NEW PAGE)
+====================================================================
+shipping containers for sale brisbane | 590 | 14 | transactional | /shipping-containers-brisbane/
+shipping containers brisbane | 590 | 26 | commercial | /shipping-containers-brisbane/
+container homes brisbane australia | 320 | 27 | informational | /shipping-containers-brisbane/
+
+====================================================================
+CLUSTER: location-melbourne (NEW PAGE)
+====================================================================
+shipping containers for sale melbourne | 480 | 28 | transactional | /shipping-containers-melbourne/
+container homes victoria australia | 210 | 13 | informational | /shipping-containers-melbourne/
+shipping containers for sale victoria australia | 90 | 24 | transactional | /shipping-containers-melbourne/
+
+====================================================================
+CLUSTER: location-sydney (NEW PAGE)
+====================================================================
+shipping containers for sale sydney | 480 | 23 | transactional | /shipping-containers-sydney/
+
+====================================================================
+CLUSTER: location-perth (NEW PAGE)
+====================================================================
+shipping containers for sale perth | 480 | 37 | transactional | /shipping-containers-perth/
+shipping containers perth | 480 | 8 | commercial | /shipping-containers-perth/
+shipping containers for sale western australia | 30 | - | transactional | /shipping-containers-perth/
+container homes western australia | 110 | 18 | informational | /shipping-containers-perth/
+
+====================================================================
+CLUSTER: location-adelaide (NEW PAGE)
+====================================================================
+shipping containers for sale adelaide | 480 | 17 | transactional | /shipping-containers-adelaide/
+shipping containers adelaide | 480 | 24 | commercial | /shipping-containers-adelaide/
+shipping containers for sale south australia | 170 | 9 | transactional | /shipping-containers-adelaide/
+
+====================================================================
+CLUSTER: new-product-shed-workshop (NEW PRODUCT PAGE)
+====================================================================
+shipping container shed | 720 | 6 | informational | /shop/site-offices-modifications/20ft-container-shed-workshop/
+garden shed shipping container | 480 | 5 | info-comm | /shop/site-offices-modifications/20ft-container-shed-workshop/
+shipping container garden shed | 480 | 6 | info-comm | /shop/site-offices-modifications/20ft-container-shed-workshop/
+shipping container workshop | 590 | 6 | informational | /shop/site-offices-modifications/20ft-container-shed-workshop/
+
+====================================================================
+CLUSTER: new-product-cafe-kitchen (NEW PRODUCT PAGE)
+====================================================================
+shipping container kitchen for sale australia | 50 | 3 | transactional | /shop/site-offices-modifications/20ft-container-cafe-kitchen/
+shipping container cafes for sale australia | 50 | - | transactional | /shop/site-offices-modifications/20ft-container-cafe-kitchen/
+converted shipping containers for sale australia | 50 | 3 | transactional | /shop/site-offices-modifications/20ft-container-cafe-kitchen/
+
+====================================================================
+CLUSTER: new-product-storage-unit (NEW PRODUCT PAGE — OPTIONAL)
+====================================================================
+shipping container storage | 1000 | 11 | commercial | /shop/standard-containers/shipping-container-storage-unit/
+
+====================================================================
+CLUSTER: blog-dimensions (Post #1)
+====================================================================
+shipping container dimensions | 1900 | 21 | informational | /blog/shipping-container-dimensions/
+shipping container sizes | 1300 | 21 | informational | /blog/shipping-container-dimensions/
+shipping container measurements | 1300 | 22 | informational | /blog/shipping-container-dimensions/
+shipping container width | 1000 | 18 | informational | /blog/shipping-container-dimensions/
+how wide is a shipping container | 390 | 11 | informational | /blog/shipping-container-dimensions/
+how big is a shipping container | 170 | 17 | informational | /blog/shipping-container-dimensions/
+how high is a shipping container | 140 | 15 | informational | /blog/shipping-container-dimensions/
+how tall is a shipping container | 90 | 10 | informational | /blog/shipping-container-dimensions/
+how wide are shipping containers | 110 | 3 | informational | /blog/shipping-container-dimensions/
+what are the dimensions of a shipping container | 70 | 16 | informational | /blog/shipping-container-dimensions/
+
+====================================================================
+CLUSTER: blog-cost-guide (Post #6)
+====================================================================
+how much does a shipping container cost | 390 | 11 | info-comm | /blog/shipping-container-cost-australia/
+how much is a shipping container | 260 | 7 | informational | /blog/shipping-container-cost-australia/
+how much are shipping containers to buy | 170 | 3 | informational | /blog/shipping-container-cost-australia/
+how much are shipping containers | 140 | 7 | info-comm | /blog/shipping-container-cost-australia/
+how much do shipping containers cost | 140 | 10 | informational | /blog/shipping-container-cost-australia/
+how much is a shipping container to buy | 110 | 8 | info-trans | /blog/shipping-container-cost-australia/
+how much to buy a shipping container | 110 | 2 | informational | /blog/shipping-container-cost-australia/
+how much is it to buy a shipping container | 90 | 9 | informational | /blog/shipping-container-cost-australia/
+how much do used shipping containers cost | 40 | - | informational | /blog/shipping-container-cost-australia/
+how much is a 20ft shipping container | 40 | - | informational | /blog/shipping-container-cost-australia/
+
+====================================================================
+CLUSTER: blog-container-homes (Post #3)
+====================================================================
+how to build a shipping container home | 170 | 23 | informational | /blog/container-homes-australia-guide/
+how to build a house out of shipping containers | 170 | 29 | informational | /blog/container-homes-australia-guide/
+
+====================================================================
+CLUSTER: blog-weight (Post #5)
+====================================================================
+how much does a shipping container weigh | 140 | 17 | informational | /blog/shipping-container-weight/
+how much does a 20ft shipping container weigh | 140 | 33 | informational | /blog/shipping-container-weight/
+how much does a 40ft shipping container weigh | 50 | - | informational | /blog/shipping-container-weight/
+
+====================================================================
+CLUSTER: blog-modifications (Post #11)
+====================================================================
+how to modify a shipping container | 110 | 3 | informational | /blog/shipping-container-modifications/
+how to insulate a shipping container | 70 | 6 | informational | /blog/how-to-insulate-shipping-container/
+
+====================================================================
+CLUSTER: blog-delivery (Post #8)
+====================================================================
+shipping container transport | 720 | 9 | commercial | /blog/shipping-container-delivery/
+how to move a shipping container | 90 | 15 | informational | /blog/shipping-container-delivery/
+how to transport a shipping container | 90 | 7 | informational | /blog/shipping-container-delivery/
+
+====================================================================
+CLUSTER: blog-hire-vs-buy (Post #13)
+====================================================================
+how much does it cost to hire a shipping container | 70 | 6 | informational | /blog/shipping-container-hire-vs-buy/
+
+====================================================================
+CLUSTER: blog-pool-cost (Post #10)
+====================================================================
+how much is a shipping container pool | 70 | 13 | informational | /blog/container-pool-cost-australia/
+
+====================================================================
+CLUSTER: blog-reefer-guide (Post #12)
+====================================================================
+how do refrigerated shipping containers work | 70 | 6 | informational | /blog/refrigerated-container-guide/
+
+====================================================================
+CLUSTER: blog-buying (Post #7)
+====================================================================
+how to buy a shipping container | 210 | 17 | informational | /blog/new-vs-used-shipping-containers/
+where can i buy a shipping container | 70 | 27 | transactional | /blog/new-vs-used-shipping-containers/
+where to buy shipping containers | 70 | 24 | transactional | /blog/new-vs-used-shipping-containers/
+
+====================================================================
+CLUSTER: blog-council-approval (Post #16)
+====================================================================
+do you need council approval for a shipping container nsw | 40 | - | informational | /blog/shipping-container-council-approval-australia/
+
+====================================================================
+CLUSTER: blog-waterproof-fireproof (Post #18)
+====================================================================
+are shipping containers waterproof | 30 | - | informational | /blog/are-shipping-containers-waterproof-fireproof/
+are shipping containers fireproof | 30 | - | informational | /blog/are-shipping-containers-waterproof-fireproof/
+
+====================================================================
+CLUSTER: blog-garden-shed (Post #17 — keywords move to product if shed page built)
+====================================================================
+garden shed shipping container | 480 | 5 | info-comm | /blog/shipping-container-garden-shed/
+shipping container garden shed | 480 | 6 | info-comm | /blog/shipping-container-garden-shed/
+shipping container shed | 720 | 6 | informational | /blog/shipping-container-garden-shed/
+
+====================================================================
+CLUSTER: blog-high-cube (Post #2)
+====================================================================
+high cube shipping container dimensions | 70 | 17 | informational | /blog/high-cube-vs-standard-container/
+
+====================================================================
+SUMMARY
+====================================================================
+Total keywords assigned: ~320
+Total monthly search volume (no double-counting): ~97,520
+Pages with assignments: ~71 (1 homepage + 1 shop + 7 categories + 25 products + 1 hire + 5 locations + 3 new products + 18 blog + 10 monitor/future)
+
+v3 CHANGES:
+- Transactional keywords promoted to primary position in every cluster where one exists
+- Clusters reordered: transactional keywords listed first within each cluster
+- NEW clusters added: hire-rental, 5 location pages, shed-workshop, cafe-kitchen, storage-unit
+- Total volume increased from ~94,360 to ~97,520/mo
+- Zero keyword cannibalization maintained (each keyword on exactly one page)

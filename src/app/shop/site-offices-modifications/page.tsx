@@ -10,9 +10,9 @@ import JsonLd, { getBreadcrumbJsonLd } from '@/components/JsonLd';
 import { PRODUCTS, SITE } from '@/config/site';
 
 export const metadata = {
-  title: 'Site Offices & Custom Modified Shipping Containers Australia',
+  title: 'Container Site Offices & Modifications for Sale | Box Mate',
   description:
-    'Architectural 20ft & 40ft container site offices, custom office layouts, and bespoke shipping container modifications engineered in Brisbane QLD 4121. Upload your floor plan or enter custom dimensions online.',
+    'Buy portable container site offices and custom modifications for construction, events and business. Office fit-outs, workshops. Prices from $12,990 ex GST. Australia-wide.',
   alternates: {
     canonical: `https://${SITE.domain}/shop/site-offices-modifications/`,
   },

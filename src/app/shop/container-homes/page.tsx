@@ -10,9 +10,9 @@ import JsonLd, { getBreadcrumbJsonLd } from '@/components/JsonLd';
 import { PRODUCTS, SITE } from '@/config/site';
 
 export const metadata = {
-  title: 'Shipping Container Homes for Sale Australia (20ft, 40ft & Custom Plans)',
+  title: 'Container Homes for Sale Australia | 20ft, 40ft & Expandable | Box Mate',
   description:
-    'Architectural 20ft studio container homes, 40ft high-cube residences, expandable 37m²–74m² granny flats, and custom architectural container home builds. GST-inclusive pricing with Brisbane QLD dispatch.',
+    'Buy shipping container homes from studio to 4-bedroom designs. Affordable, architecturally designed container houses. Prices from $24,990 ex GST. Delivered Australia-wide.',
   alternates: {
     canonical: `https://${SITE.domain}/shop/container-homes/`,
   },

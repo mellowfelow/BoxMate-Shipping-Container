@@ -28,15 +28,14 @@ export async function generateMetadata({
   const priceStr = `$${prod.price.toLocaleString('en-AU')} AUD Inc. GST`;
 
   return {
-    title: `${prod.name} (${priceStr}) — Full Specs & Delivery`,
-    description: `${prod.shortDescription} Price: ${priceStr}. External dimensions: ${prod.specs.externalDims}. Nationwide delivery from Brisbane QLD 4121.`,
+    title: `${prod.name} for Sale | From ${priceStr}`,
+    description: `Buy a ${prod.name.toLowerCase()}. ${prod.shortDescription} From ${priceStr}. ${prod.specs.externalDims}. Australia-wide delivery.`,
     keywords: [
-      'shipping containers for sale',
-      'shipping containers for sale australia',
-      prod.name.toLowerCase(),
+      `${prod.name.toLowerCase()} for sale`,
       `${prod.size.toLowerCase()} shipping container for sale`,
-      cat ? `${cat.name.toLowerCase()} australia` : 'shipping containers australia',
-      'buy shipping containers brisbane qld',
+      prod.name.toLowerCase(),
+      cat ? `${cat.name.toLowerCase()} for sale australia` : 'shipping containers for sale australia',
+      'buy shipping containers australia',
     ],
     alternates: {
       canonical: `https://${SITE.domain}/shop/${prod.category}/${prod.slug}/`,

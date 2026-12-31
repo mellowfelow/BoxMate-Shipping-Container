@@ -9,9 +9,9 @@ import JsonLd, { getBreadcrumbJsonLd } from '@/components/JsonLd';
 import { PRODUCTS, SITE } from '@/config/site';
 
 export const metadata = {
-  title: '20ft & 40ft High Cube Shipping Containers for Sale Australia (New & Used)',
+  title: 'High Cube Shipping Containers for Sale | 20ft & 40ft | Box Mate',
   description:
-    'Extra-tall 2.9m (9ft 6in) 20ft and 40ft High Cube shipping containers, High Cube side-openers, and High Cube reefers. Choose Brand New or Used Cargo Worthy with Brisbane QLD delivery.',
+    'Buy 20ft and 40ft high cube shipping containers with extra height. New and used from $3,490 ex GST. 9ft 6in tall. Australia-wide delivery.',
   alternates: {
     canonical: `https://${SITE.domain}/shop/high-cube-containers/`,
   },
