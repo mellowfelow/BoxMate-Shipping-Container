@@ -7,76 +7,6 @@ import { SITE, CATEGORIES, PRODUCTS } from '@/config/site';
 import { useCart } from './CartContext';
 import BrandLogo from './BrandLogo';
 
-interface ShopSubLink {
-  label: string;
-  href: string;
-}
-
-function getCategorySubLinks(categorySlug: string): ShopSubLink[] {
-  const directProducts = PRODUCTS.filter((p) => p.category === categorySlug).map((p) => ({
-    label: p.name
-      .replace(/ Shipping Container$/i, '')
-      .replace(/ Container$/i, ''),
-    href: `/shop/${p.category}/${p.slug}/`,
-  }));
-
-  if (categorySlug === 'container-homes') {
-    return [
-      ...directProducts,
-      {
-        label: 'Custom Home 2D/3D Plans',
-        href: '/custom-plans/',
-      },
-    ];
-  }
-
-  if (categorySlug === 'site-offices-modifications') {
-    return [
-      ...directProducts,
-      {
-        label: 'Custom Office 2D/3D Plans',
-        href: '/custom-plans/',
-      },
-    ];
-  }
-
-  if (categorySlug === 'refrigerated-reefers') {
-    const hcReefer = PRODUCTS.find(
-      (p) => p.slug === '40ft-high-cube-refrigerated-reefer-container'
-    );
-    return [
-      ...directProducts,
-      ...(hcReefer
-        ? [
-            {
-              label: '40ft High Cube Reefer',
-              href: `/shop/${hcReefer.category}/${hcReefer.slug}/`,
-            },
-          ]
-        : []),
-    ];
-  }
-
-  if (categorySlug === 'side-opening-specialized') {
-    const hcSide = PRODUCTS.find(
-      (p) => p.slug === '40ft-high-cube-side-opening-container'
-    );
-    return [
-      ...directProducts,
-      ...(hcSide
-        ? [
-            {
-              label: '40ft High Cube Side-Opening',
-              href: `/shop/${hcSide.category}/${hcSide.slug}/`,
-            },
-          ]
-        : []),
-    ];
-  }
-
-  return directProducts;
-}
-
 export default function Nav({
   cartCount: propCartCount,
   onOpenCart: propOpenCart,
@@ -87,7 +17,6 @@ export default function Nav({
   const { totalCount, openCart, compareList, openCompare } = useCart();
   const [mobileOpen, setMobileOpen] = useState(false);
   const [shopOpen, setShopOpen] = useState(false);
-  const [mobileExpandedCat, setMobileExpandedCat] = useState<string | null>(null);
 
   const count = propCartCount !== undefined ? propCartCount : totalCount;
   const handleOpenCart = propOpenCart || openCart;
@@ -122,16 +51,15 @@ export default function Nav({
             </Link>
 
             {shopOpen && (
-              <div className="absolute left-1/2 -translate-x-1/2 top-full pt-1 w-[840px] max-w-[94vw] z-50">
+              <div className="absolute left-1/2 -translate-x-1/2 top-full pt-1 w-[520px] max-w-[94vw] z-50">
                 <div className="bg-white border border-[#E4E0D6] shadow-2xl">
-                  {/* Top Bar Inside Dropdown */}
                   <div className="px-6 py-3.5 bg-[#FAF9F5] border-b border-[#E4E0D6] flex items-center justify-between gap-4">
                     <Link
                       href="/shop/"
                       onClick={() => setShopOpen(false)}
                       className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.15em] text-[#141C18] hover:text-[#A67C52] transition-colors"
                     >
-                      <span>All Shipping Containers for Sale ({PRODUCTS.length})</span>
+                      <span>All Containers ({PRODUCTS.length})</span>
                       <ArrowRight className="w-3.5 h-3.5" />
                     </Link>
                     <Link
@@ -139,37 +67,23 @@ export default function Nav({
                       onClick={() => setShopOpen(false)}
                       className="text-xs font-semibold uppercase tracking-[0.14em] text-[#A67C52] hover:text-[#141C18] transition-colors"
                     >
-                      Custom 2D/3D Plans Studio &rarr;
+                      Custom Plans &rarr;
                     </Link>
                   </div>
 
-                  {/* Categories & Subcategories Grid */}
-                  <div className="p-6 grid grid-cols-3 gap-x-7 gap-y-6">
+                  <div className="p-5 grid grid-cols-2 gap-x-6 gap-y-1">
                     {CATEGORIES.map((cat) => {
-                      const subLinks = getCategorySubLinks(cat.slug);
+                      const count = PRODUCTS.filter((p) => p.category === cat.slug).length;
                       return (
-                        <div key={cat.slug} className="space-y-2">
-                          <Link
-                            href={`/shop/${cat.slug}/`}
-                            onClick={() => setShopOpen(false)}
-                            className="block text-xs font-semibold uppercase tracking-[0.14em] text-[#141C18] hover:text-[#A67C52] pb-1.5 border-b border-[#EFECE4] transition-colors"
-                          >
-                            {cat.name}
-                          </Link>
-                          <ul className="space-y-1.5 pt-0.5">
-                            {subLinks.map((sub) => (
-                              <li key={sub.href}>
-                                <Link
-                                  href={sub.href}
-                                  onClick={() => setShopOpen(false)}
-                                  className="block text-[13px] text-[#4A544F] hover:text-[#A67C52] transition-colors leading-snug"
-                                >
-                                  {sub.label}
-                                </Link>
-                              </li>
-                            ))}
-                          </ul>
-                        </div>
+                        <Link
+                          key={cat.slug}
+                          href={`/shop/${cat.slug}/`}
+                          onClick={() => setShopOpen(false)}
+                          className="flex items-center justify-between gap-2 px-3 py-2.5 text-sm text-[#141C18] hover:bg-[#FAF9F5] hover:text-[#A67C52] transition-colors"
+                        >
+                          <span className="font-medium">{cat.name}</span>
+                          <span className="text-[11px] text-[#787F7A] font-mono">{count}</span>
+                        </Link>
                       );
                     })}
                   </div>
@@ -244,18 +158,14 @@ export default function Nav({
         </div>
       </div>
 
-      {/* Mobile Menu — Shop (categories + expandable subs), About, Contact, Commercial */}
+      {/* Mobile Menu */}
       {mobileOpen && (
-        <div className="lg:hidden bg-white border-t border-[#E4E0D6] px-6 py-6 space-y-5 max-h-[82vh] overflow-y-auto">
-          <div className="space-y-2.5">
-            <div className="flex items-center justify-between">
-              <Link
-                href="/shop/"
-                onClick={() => setMobileOpen(false)}
-                className="text-[11px] font-semibold uppercase tracking-[0.18em] text-[#A67C52] hover:text-[#141C18]"
-              >
+        <div className="lg:hidden bg-white border-t border-[#E4E0D6] px-6 py-5 space-y-4 max-h-[82vh] overflow-y-auto">
+          <div className="space-y-1">
+            <div className="flex items-center justify-between pb-2">
+              <span className="text-[11px] font-semibold uppercase tracking-[0.18em] text-[#A67C52]">
                 Shop
-              </Link>
+              </span>
               <Link
                 href="/shop/"
                 onClick={() => setMobileOpen(false)}
@@ -266,55 +176,21 @@ export default function Nav({
             </div>
 
             <div className="divide-y divide-[#EFECE4] border-y border-[#EFECE4]">
-              {CATEGORIES.map((cat) => {
-                const subLinks = getCategorySubLinks(cat.slug);
-                const isExpanded = mobileExpandedCat === cat.slug;
-                return (
-                  <div key={cat.slug} className="py-2.5">
-                    <div className="flex items-center justify-between gap-2">
-                      <Link
-                        href={`/shop/${cat.slug}/`}
-                        onClick={() => setMobileOpen(false)}
-                        className="text-sm font-medium text-[#141C18] hover:text-[#A67C52]"
-                      >
-                        {cat.name}
-                      </Link>
-                      <button
-                        type="button"
-                        onClick={() =>
-                          setMobileExpandedCat(isExpanded ? null : cat.slug)
-                        }
-                        aria-label={`Toggle ${cat.name} subcategories`}
-                        className="p-1 text-[#5E6762] hover:text-[#141C18] cursor-pointer"
-                      >
-                        <ChevronDown
-                          className={`w-4 h-4 transition-transform ${
-                            isExpanded ? 'rotate-180 text-[#A67C52]' : ''
-                          }`}
-                        />
-                      </button>
-                    </div>
-                    {isExpanded && (
-                      <div className="mt-2 pl-3 border-l border-[#E4E0D6] space-y-1.5">
-                        {subLinks.map((sub) => (
-                          <Link
-                            key={sub.href}
-                            href={sub.href}
-                            onClick={() => setMobileOpen(false)}
-                            className="block text-xs text-[#4A544F] hover:text-[#A67C52] py-0.5"
-                          >
-                            {sub.label}
-                          </Link>
-                        ))}
-                      </div>
-                    )}
-                  </div>
-                );
-              })}
+              {CATEGORIES.map((cat) => (
+                <Link
+                  key={cat.slug}
+                  href={`/shop/${cat.slug}/`}
+                  onClick={() => setMobileOpen(false)}
+                  className="flex items-center justify-between py-3 text-sm font-medium text-[#141C18] hover:text-[#A67C52]"
+                >
+                  <span>{cat.name}</span>
+                  <ArrowRight className="w-3.5 h-3.5 text-[#C9C5B9]" />
+                </Link>
+              ))}
             </div>
           </div>
 
-          <div className="flex flex-col gap-3.5 pt-1">
+          <div className="flex flex-col gap-3 pt-1 border-t border-[#EFECE4]">
             <Link
               href="/custom-plans/"
               onClick={() => setMobileOpen(false)}

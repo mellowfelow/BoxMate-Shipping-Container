@@ -1,57 +1,48 @@
-import { notFound } from 'next/navigation';
+'use client';
+
+import { useState, useMemo } from 'react';
+import { notFound, useParams } from 'next/navigation';
 import Link from 'next/link';
 import AnnouncementBar from '@/components/AnnouncementBar';
 import Nav from '@/components/Nav';
 import Footer from '@/components/Footer';
 import ChatHub from '@/components/ChatHub';
 import ProductCard from '@/components/ProductCard';
-import JsonLd, { getBreadcrumbJsonLd } from '@/components/JsonLd';
-import { CATEGORIES, PRODUCTS, SITE } from '@/config/site';
+import { CATEGORIES, PRODUCTS } from '@/config/site';
 
-export async function generateStaticParams() {
-  return CATEGORIES.map((c) => ({ category: c.slug }));
-}
-
-export async function generateMetadata({
-  params,
-}: {
-  params: Promise<{ category: string }>;
-}) {
-  const { category } = await params;
+export default function CategoryPage() {
+  const { category } = useParams<{ category: string }>();
   const cat = CATEGORIES.find((c) => c.slug === category);
-  if (!cat) return { title: 'Category Not Found' };
 
-  return {
-    title: cat.seoTitle,
-    description: cat.seoDescription,
-    alternates: {
-      canonical: `https://${SITE.domain}/shop/${cat.slug}/`,
-    },
-  };
-}
-
-export default async function CategoryPage({
-  params,
-}: {
-  params: Promise<{ category: string }>;
-}) {
-  const { category } = await params;
-  const cat = CATEGORIES.find((c) => c.slug === category);
+  const [lengthFilter, setLengthFilter] = useState<string>('all');
+  const [conditionFilter, setConditionFilter] = useState<'all' | 'new' | 'used'>('all');
 
   if (!cat) notFound();
 
-  const catProducts = PRODUCTS.filter((p) => p.category === cat.slug);
+  const allCatProducts = PRODUCTS.filter((p) => p.category === cat.slug);
 
-  const breadcrumbs = [
-    { name: 'Home', url: `https://${SITE.domain}/` },
-    { name: 'Shop', url: `https://${SITE.domain}/shop/` },
-    { name: cat.name, url: `https://${SITE.domain}/shop/${cat.slug}/` },
-  ];
+  const availableLengths = useMemo(() => {
+    const lengths = [...new Set(allCatProducts.map((p) => p.lengthFt))].sort((a, b) => a - b);
+    return lengths;
+  }, [allCatProducts]);
+
+  const filtered = useMemo(() => {
+    return allCatProducts.filter((p) => {
+      const lenMatch = lengthFilter === 'all' || String(p.lengthFt) === lengthFilter;
+      const condMatch =
+        conditionFilter === 'all' ||
+        (conditionFilter === 'new' && p.conditionOptions.some((o) => o.id === 'new')) ||
+        (conditionFilter === 'used' && p.conditionOptions.some((o) => o.id === 'used'));
+      return lenMatch && condMatch;
+    });
+  }, [allCatProducts, lengthFilter, conditionFilter]);
+
+  const hasMultipleLengths = availableLengths.length > 1;
+  const hasUsedOptions = allCatProducts.some((p) => p.conditionOptions.some((o) => o.id === 'used'));
+  const showFilters = hasMultipleLengths || hasUsedOptions;
 
   return (
     <div className="min-h-screen bg-[#F7F6F2] text-[#141C18]">
-      <JsonLd data={getBreadcrumbJsonLd(breadcrumbs)} />
-
       <AnnouncementBar />
       <Nav />
 
@@ -76,12 +67,93 @@ export default async function CategoryPage({
           </div>
         </section>
 
-        <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 lg:py-16">
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7">
-            {catProducts.map((product) => (
-              <ProductCard key={product.id} product={product} />
-            ))}
-          </div>
+        <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 lg:py-16 space-y-8">
+          {showFilters && (
+            <div className="flex flex-wrap items-center gap-x-6 gap-y-3 border-b border-[#E4E0D6] pb-5">
+              {hasMultipleLengths && (
+                <div className="flex flex-wrap items-center gap-2 text-xs">
+                  <span className="uppercase tracking-[0.14em] text-[#787F7A] font-semibold">
+                    Length:
+                  </span>
+                  <button
+                    type="button"
+                    onClick={() => setLengthFilter('all')}
+                    className={`px-3 py-1.5 font-mono uppercase transition-colors cursor-pointer ${
+                      lengthFilter === 'all'
+                        ? 'bg-[#A67C52] text-white font-semibold'
+                        : 'bg-white border border-[#E4E0D6] text-[#4A544F] hover:border-[#141C18]'
+                    }`}
+                  >
+                    Any
+                  </button>
+                  {availableLengths.map((len) => (
+                    <button
+                      key={len}
+                      type="button"
+                      onClick={() => setLengthFilter(String(len))}
+                      className={`px-3 py-1.5 font-mono uppercase transition-colors cursor-pointer ${
+                        lengthFilter === String(len)
+                          ? 'bg-[#A67C52] text-white font-semibold'
+                          : 'bg-white border border-[#E4E0D6] text-[#4A544F] hover:border-[#141C18]'
+                      }`}
+                    >
+                      {len}ft
+                    </button>
+                  ))}
+                </div>
+              )}
+
+              {hasUsedOptions && (
+                <div className="flex flex-wrap items-center gap-2 text-xs">
+                  <span className="uppercase tracking-[0.14em] text-[#787F7A] font-semibold">
+                    Condition:
+                  </span>
+                  {[
+                    { id: 'all', label: 'All' },
+                    { id: 'new', label: 'New Available' },
+                    { id: 'used', label: 'Used Available' },
+                  ].map((opt) => (
+                    <button
+                      key={opt.id}
+                      type="button"
+                      onClick={() => setConditionFilter(opt.id as 'all' | 'new' | 'used')}
+                      className={`px-3 py-1.5 uppercase tracking-[0.1em] transition-colors cursor-pointer ${
+                        conditionFilter === opt.id
+                          ? 'bg-[#141C18] text-white font-semibold'
+                          : 'bg-white border border-[#E4E0D6] text-[#4A544F] hover:border-[#141C18]'
+                      }`}
+                    >
+                      {opt.label}
+                    </button>
+                  ))}
+                </div>
+              )}
+            </div>
+          )}
+
+          {filtered.length === 0 ? (
+            <div className="bg-white border border-[#E4E0D6] p-12 text-center space-y-3">
+              <p className="font-display text-2xl text-[#141C18]">
+                No containers match those filters.
+              </p>
+              <button
+                type="button"
+                onClick={() => {
+                  setLengthFilter('all');
+                  setConditionFilter('all');
+                }}
+                className="text-xs font-semibold uppercase tracking-[0.16em] text-[#A67C52] hover:text-[#141C18] cursor-pointer"
+              >
+                Reset Filters
+              </button>
+            </div>
+          ) : (
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-7">
+              {filtered.map((product) => (
+                <ProductCard key={product.id} product={product} />
+              ))}
+            </div>
+          )}
         </section>
       </main>
 
