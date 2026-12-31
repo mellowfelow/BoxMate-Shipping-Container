@@ -18,6 +18,7 @@ import ChatHub from '@/components/ChatHub';
 import SmartImage from '@/components/SmartImage';
 import ProductCard from '@/components/ProductCard';
 import QuoteCalculator from '@/components/QuoteCalculator';
+import HeroSlider from '@/components/HeroSlider';
 import JsonLd, { getOrganizationJsonLd, getFaqJsonLd } from '@/components/JsonLd';
 import {
   SITE,
@@ -49,82 +50,8 @@ export default function HomePage() {
       <Nav />
 
       <main id="main">
-        {/* 1. LUXURY AUSTRALIAN ARCHITECTURAL HERO */}
-        <section className="relative bg-[#141C18] text-[#F7F6F2] overflow-hidden">
-          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 lg:py-24">
-            <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
-              <div className="lg:col-span-5 space-y-7">
-                <div className="text-[11px] font-semibold uppercase tracking-[0.24em] text-[#C89D6C]">
-                  Brisbane QLD 4121 · New, Used, High Cubes, Homes &amp; Pools
-                </div>
-
-                <h1 className="font-display text-5xl sm:text-6xl font-semibold text-white leading-[1.06] tracking-tight">
-                  Shipping Containers for Sale Across Australia.
-                </h1>
-
-                <p className="text-base text-[#D3CFC3] leading-relaxed max-w-md">
-                  Direct Australian supply of brand new and used cargo-worthy 10ft, 20ft, 40ft &amp;
-                  High Cube shipping containers, architectural container homes, and steel swimming
-                  pools—transparently priced Inc. 10% GST with instant postcode delivery quotes.
-                </p>
-
-                <div className="flex flex-wrap items-center gap-3.5 pt-2">
-                  <Link
-                    href="/shop/"
-                    className="inline-flex items-center gap-2 bg-[#A67C52] hover:bg-[#B88B5E] text-white text-xs font-semibold uppercase tracking-[0.16em] px-7 py-4 transition-colors"
-                  >
-                    <span>Explore Collection</span>
-                    <ArrowRight className="w-4 h-4" />
-                  </Link>
-                  <Link
-                    href="/shop/container-homes/"
-                    className="inline-flex items-center gap-2 border border-white/25 hover:border-white text-white text-xs font-semibold uppercase tracking-[0.16em] px-7 py-4 transition-colors"
-                  >
-                    <span>Container Homes</span>
-                    <ArrowUpRight className="w-4 h-4" />
-                  </Link>
-                </div>
-
-                {/* Unboxed Authority Metrics */}
-                <div className="pt-6 border-t border-white/15 grid grid-cols-3 gap-4 text-xs">
-                  <div>
-                    <div className="font-mono text-lg font-semibold text-white">Inc. GST</div>
-                    <div className="text-[#A9A599] mt-0.5">Every listed price</div>
-                  </div>
-                  <div>
-                    <div className="font-mono text-lg font-semibold text-white">QLD 4121</div>
-                    <div className="text-[#A9A599] mt-0.5">Brisbane dispatch hub</div>
-                  </div>
-                  <div>
-                    <div className="font-mono text-lg font-semibold text-white">Est. 2019</div>
-                    <div className="text-[#A9A599] mt-0.5">ABN verified Pty Ltd</div>
-                  </div>
-                </div>
-              </div>
-
-              <div className="lg:col-span-7">
-                <div className="relative aspect-[16/10] w-full overflow-hidden border border-white/15 bg-[#1D2621]">
-                  <SmartImage
-                    src="/images/hero-container-home.jpg"
-                    alt="Luxury matte charcoal 40ft architectural shipping container home in coastal Australia"
-                    priority
-                    sizes="(max-width: 1024px) 100vw, 58vw"
-                  />
-                </div>
-                <div className="mt-3 flex flex-wrap items-center justify-between gap-2 text-xs text-[#A9A599]">
-                  <span>Featured: 40ft High Cube Architectural Container Home</span>
-                  <Link
-                    href="/shop/container-homes/40ft-high-cube-one-bedroom-container-home/"
-                    className="text-[#C89D6C] hover:text-white inline-flex items-center gap-1"
-                  >
-                    <span>Inspect Specifications ($42,900 Inc. GST)</span>
-                    <ArrowUpRight className="w-3.5 h-3.5" />
-                  </Link>
-                </div>
-              </div>
-            </div>
-          </div>
-        </section>
+        {/* 1. FULL-WIDTH HERO SLIDER */}
+        <HeroSlider />
 
         {/* 2. CURATED COLLECTIONS GRID (INCLUDES CONTAINER HOMES & POOLS) */}
         <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 lg:py-24">

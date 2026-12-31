@@ -83,9 +83,9 @@ export const SITE = {
   abnStatus: 'Active from 30 Aug 2019',
   gstRegistered: 'Registered from 30 Aug 2019',
   primaryKeyword: 'shipping containers for sale',
-  tagline: 'Shipping Containers for Sale Australia — High Cubes, Homes & Pools',
+  tagline: 'Shipping Containers for Sale Australia - High Cubes, Homes & Pools',
   description:
-    'Shipping containers for sale Australia-wide. New & used 10ft, 20ft, 40ft & High Cube units, homes & pools — Inc. GST with instant delivery quotes.',
+    'Shipping containers for sale Australia-wide. New & used 10ft, 20ft, 40ft & High Cube units, homes & pools - Inc. GST with instant delivery quotes.',
   primaryColor: '#141C18', // Deep Australian Eucalyptus Charcoal
   accentColor: '#A67C52', // Brushed Ochre / Australian Brass
   surfaceColor: '#F7F6F2', // Warm Coastal Limestone
@@ -109,7 +109,7 @@ export const CONTACT = {
   location: 'Brisbane, QLD 4121, Australia',
   postcode: '4121',
   depotAddress: 'Brisbane Dispatch Hub, QLD 4121',
-  hours: 'Mon–Fri: 7:30am – 5:00pm AEST | Sat: 8:00am – 12:30pm AEST',
+  hours: 'Mon-Fri: 7:30am - 5:00pm AEST | Sat: 8:00am - 12:30pm AEST',
 };
 
 export const ORDER_RULES = {
@@ -182,73 +182,73 @@ export const REPLY = {
 export const SHIPPING_ZONES: ShippingZone[] = [
   {
     id: 'brisbane-metro',
-    name: 'Brisbane Metro, Logan & Ipswich (QLD 4000–4209, 4300–4306)',
+    name: 'Brisbane Metro, Logan & Ipswich (QLD 4000-4209, 4300-4306)',
     regionLabel: 'Brisbane Metro QLD',
-    distanceNote: '0–50 km from Brisbane QLD 4121 depot',
+    distanceNote: '0-50 km from Brisbane QLD 4121 depot',
     baseRate20ft: 385,
     baseRate40ft: 550,
     craneSurcharge: 385,
-    transitDays: '1–2 business days',
+    transitDays: '1-2 business days',
   },
   {
     id: 'se-qld-coast',
-    name: 'Gold Coast, Sunshine Coast & Toowoomba (QLD 4210–4299, 4350–4575)',
+    name: 'Gold Coast, Sunshine Coast & Toowoomba (QLD 4210-4299, 4350-4575)',
     regionLabel: 'South East QLD',
-    distanceNote: '50–150 km from Brisbane QLD 4121 depot',
+    distanceNote: '50-150 km from Brisbane QLD 4121 depot',
     baseRate20ft: 595,
     baseRate40ft: 825,
     craneSurcharge: 440,
-    transitDays: '2–3 business days',
+    transitDays: '2-3 business days',
   },
   {
     id: 'regional-qld',
     name: 'Regional QLD (Bundaberg, Rockhampton, Mackay, Townsville, Cairns)',
     regionLabel: 'Regional QLD',
-    distanceNote: '350–1,700 km north/west of Brisbane QLD 4121',
+    distanceNote: '350-1,700 km north/west of Brisbane QLD 4121',
     baseRate20ft: 1650,
     baseRate40ft: 2450,
     craneSurcharge: 550,
-    transitDays: '3–6 business days',
+    transitDays: '3-6 business days',
   },
   {
     id: 'nsw-metro',
-    name: 'Sydney, Newcastle, Byron & NSW / ACT (2000–2999)',
+    name: 'Sydney, Newcastle, Byron & NSW / ACT (2000-2999)',
     regionLabel: 'NSW & ACT',
     distanceNote: 'Interstate highway/rail corridor ex Brisbane QLD 4121',
     baseRate20ft: 2350,
     baseRate40ft: 3650,
     craneSurcharge: 550,
-    transitDays: '4–6 business days',
+    transitDays: '4-6 business days',
   },
   {
     id: 'vic-metro',
-    name: 'Melbourne, Geelong & Regional VIC (3000–3999)',
+    name: 'Melbourne, Geelong & Regional VIC (3000-3999)',
     regionLabel: 'Victoria',
     distanceNote: 'Interstate linehaul ex Brisbane QLD 4121',
     baseRate20ft: 2950,
     baseRate40ft: 3950,
     craneSurcharge: 550,
-    transitDays: '5–7 business days',
+    transitDays: '5-7 business days',
   },
   {
     id: 'sa-metro',
-    name: 'Adelaide & South Australia (5000–5799)',
+    name: 'Adelaide & South Australia (5000-5799)',
     regionLabel: 'South Australia',
     distanceNote: 'Interstate rail/road linehaul ex Brisbane QLD 4121',
     baseRate20ft: 3450,
     baseRate40ft: 4550,
     craneSurcharge: 600,
-    transitDays: '6–8 business days',
+    transitDays: '6-8 business days',
   },
   {
     id: 'wa-nt-tas',
-    name: 'Perth WA, Darwin NT & Hobart TAS (0800–0999, 6000–7499)',
+    name: 'Perth WA, Darwin NT & Hobart TAS (0800-0999, 6000-7499)',
     regionLabel: 'WA, NT & TAS',
     distanceNote: 'Long-haul interstate freight ex Brisbane QLD 4121',
     baseRate20ft: 4950,
     baseRate40ft: 6150,
     craneSurcharge: 660,
-    transitDays: '7–12 business days',
+    transitDays: '7-12 business days',
   },
   {
     id: 'depot-pickup',
@@ -271,7 +271,7 @@ export const BRAND = {
     'Standardised transparent GST-inclusive pricing with selectable New or Used conditions and automated postcode-based delivery calculation across every Australian state.',
   ],
   differentiation: [
-    'Direct Australian private company (ABN 41 635 891 735) — verify our active GST registration directly on the Australian Business Register.',
+    'Direct Australian private company (ABN 41 635 891 735) - verify our active GST registration directly on the Australian Business Register.',
     'Choose Brand New (Single Trip) or Used (Cargo Worthy) directly on any container size or type, with transparent 10% GST-inclusive pricing.',
     'ISO 1496 Corten-A steel construction inspected in Brisbane QLD 4121 for structural integrity, weatherproof seals, and compliant transport placement.',
   ],
@@ -294,7 +294,7 @@ export const CATEGORIES: Category[] = [
     name: 'High Cube Containers',
     shortTitle: 'High Cube',
     description:
-      'Extra-tall 2.9m (9ft 6in) 20ft and 40ft High Cube ISO containers—305mm extra internal headroom in Brand New or Used Cargo Worthy condition.',
+      'Extra-tall 2.9m (9ft 6in) 20ft and 40ft High Cube ISO containers-305mm extra internal headroom in Brand New or Used Cargo Worthy condition.',
     image: '/images/standard-container.jpg',
     seoTitle: '20ft & 40ft High Cube Shipping Containers for Sale Australia | Box Mate',
     seoDescription:
@@ -316,7 +316,7 @@ export const CATEGORIES: Category[] = [
     name: 'Standard Containers',
     shortTitle: 'Standard Storage',
     description:
-      '10ft, 20ft, and 40ft General Purpose ISO shipping containers—select Brand New Single Trip or inspected Used Cargo Worthy.',
+      '10ft, 20ft, and 40ft General Purpose ISO shipping containers-select Brand New Single Trip or inspected Used Cargo Worthy.',
     image: '/images/standard-container.jpg',
     seoTitle: '10ft, 20ft & 40ft Standard Shipping Containers for Sale Australia | Box Mate',
     seoDescription:
@@ -349,7 +349,7 @@ export const CATEGORIES: Category[] = [
     name: 'Flat Rack, Open Top & Side-Opening',
     shortTitle: 'Flat Rack / Open Top',
     description:
-      'Collapsible 20ft & 40ft Flat Racks, crane-loadable Open Top containers with tarpaulins, and full bi-fold Side-Opening containers—New or Used.',
+      'Collapsible 20ft & 40ft Flat Racks, crane-loadable Open Top containers with tarpaulins, and full bi-fold Side-Opening containers-New or Used.',
     image: '/images/flat-rack-container.jpg',
     seoTitle: 'Flat Rack, Open Top & Side-Opening Shipping Containers Australia | Box Mate',
     seoDescription:
@@ -390,14 +390,14 @@ export const PRODUCTS: Product[] = [
     shippingClass: 'standard',
     condition: 'New or Used Available',
     size: '20ft High Cube (2.90m H)',
-    leadTime: 'In stock — 1–2 days Brisbane dispatch',
+    leadTime: 'In stock - 1-2 days Brisbane dispatch',
     shortDescription:
-      'Extra-tall 2.90m (9ft 6in) 20ft High Cube container delivering 37.4m³ volume and 305mm extra internal headroom—available New or Used.',
+      'Extra-tall 2.90m (9ft 6in) 20ft High Cube container delivering 37.4m3 volume and 305mm extra internal headroom-available New or Used.',
     description:
       'Built for tall machinery, stacked pallet racking, or residential studio conversions where standard ceiling height feels tight. Provides an extra 305mm (1ft) of vertical headroom over a General Purpose 20ft unit while retaining a compact 6.06m footprint that lands easily on standard tilt-tray trucks. Select Brand New (Single Trip) or inspected Used (Cargo Worthy) before requesting your delivered quote.',
     highlights: [
       'Extra 305mm vertical clearance (2,698mm internal height vs 2,393mm standard)',
-      '37.4m³ total volume — 13% more capacity in the same 20ft yard footprint',
+      '37.4m3 total volume - 13% more capacity in the same 20ft yard footprint',
       'Available in Brand New Single Trip or inspected Used Cargo Worthy grades',
       '28mm structural marine plywood flooring & anti-corrosive Corten-A steel',
     ],
@@ -408,7 +408,7 @@ export const PRODUCTS: Product[] = [
       internalDims: '5,898mm L × 2,352mm W × 2,698mm H',
       tareWeight: '2,350 kg',
       maxPayload: '28,130 kg',
-      cubicCapacity: '37.4 m³',
+      cubicCapacity: '37.4 m3',
       floorType: '28mm Structural Marine Plywood',
       material: 'Anti-Corrosive Corten-A Weathering Steel',
       doors: 'High-Clearance Twin Cargo Doors (2,585mm Door Height)',
@@ -436,7 +436,7 @@ export const PRODUCTS: Product[] = [
         label: 'Used (Cargo Worthy WWT)',
         shortLabel: 'Used',
         price: 2990,
-        note: 'Inspected wind- & watertight 76.4m³ bulk commercial unit',
+        note: 'Inspected wind- & watertight 76.4m3 bulk commercial unit',
       },
     ],
     lengthFt: 40,
@@ -444,13 +444,13 @@ export const PRODUCTS: Product[] = [
     shippingClass: 'standard',
     condition: 'New or Used Available',
     size: '40ft High Cube (2.90m H)',
-    leadTime: 'In stock — 2–3 days Brisbane dispatch',
+    leadTime: 'In stock - 2-3 days Brisbane dispatch',
     shortDescription:
-      'Australia’s benchmark 76.4m³ extra-tall 40ft High Cube container for bulk commercial warehousing, farm machinery, or architectural builds.',
+      'Australia\'s benchmark 76.4m3 extra-tall 40ft High Cube container for bulk commercial warehousing, farm machinery, or architectural builds.',
     description:
       'Delivering 76.4 cubic metres of dry, secure steel space with an extra 305mm ceiling height over standard containers. Choose Brand New (Single Trip) for showroom-clean finishes and factory lockboxes, or Used (Cargo Worthy) for maximum storage volume per dollar. Delivered cleanly via dedicated 40ft side-loader truck from Brisbane QLD 4121.',
     highlights: [
-      'Massive 76.4m³ capacity with 2.70m internal ceiling clearance',
+      'Massive 76.4m3 capacity with 2.70m internal ceiling clearance',
       'Choose Brand New Single Trip ($5,590) or Used Cargo Worthy ($2,990)',
       'Heavy-duty ISO corner castings and 26.5-tonne structural payload rating',
       'Direct side-loader delivery from Brisbane QLD 4121 Australia-wide',
@@ -462,7 +462,7 @@ export const PRODUCTS: Product[] = [
       internalDims: '12,032mm L × 2,352mm W × 2,698mm H',
       tareWeight: '3,920 kg',
       maxPayload: '26,560 kg',
-      cubicCapacity: '76.4 m³',
+      cubicCapacity: '76.4 m3',
       floorType: '28mm Structural Marine Plywood',
       material: 'Anti-Corrosive Corten-A Steel',
       doors: 'High-Clearance Twin Cargo Doors (2,585mm Clear Entry)',
@@ -498,7 +498,7 @@ export const PRODUCTS: Product[] = [
     shippingClass: 'standard',
     condition: 'New or Used Available',
     size: '40ft High Cube Bi-Fold Side',
-    leadTime: 'In stock — 2–4 days Brisbane dispatch',
+    leadTime: 'In stock - 2-4 days Brisbane dispatch',
     shortDescription:
       'Extra-tall 2.90m 40ft High Cube with full-length articulated bi-fold side doors for wide timber, steel, vehicles, and hospitality venues.',
     description:
@@ -516,7 +516,7 @@ export const PRODUCTS: Product[] = [
       internalDims: '12,032mm L × 2,287mm W × 2,605mm H',
       tareWeight: '5,350 kg',
       maxPayload: '25,130 kg',
-      cubicCapacity: '71.8 m³',
+      cubicCapacity: '71.8 m3',
       floorType: '28mm Structural Marine Plywood',
       material: 'Reinforced Corten-A Steel Frame',
       doors: 'Full-Length Bi-Fold Side Doors + End Cargo Doors',
@@ -552,9 +552,9 @@ export const PRODUCTS: Product[] = [
     shippingClass: 'standard',
     condition: 'Used PTI or New Available',
     size: '40ft High Cube Reefer (-30°C to +30°C)',
-    leadTime: '3–5 days pre-trip QA ex Brisbane',
+    leadTime: '3-5 days pre-trip QA ex Brisbane',
     shortDescription:
-      'High-volume 67.5m³ temperature-controlled 40ft High Cube coldroom with stainless walls and Carrier/Thermo King 3-phase machinery.',
+      'High-volume 67.5m3 temperature-controlled 40ft High Cube coldroom with stainless walls and Carrier/Thermo King 3-phase machinery.',
     description:
       'Commercial Australian cold-chain storage capable of holding 20 standard Australian pallets from -30°C deep freeze to +30°C climate-controlled produce chilling. Extra High Cube clearance ensures optimal cold-air circulation above tall pallet loads.',
     highlights: [
@@ -570,7 +570,7 @@ export const PRODUCTS: Product[] = [
       internalDims: '11,580mm L × 2,290mm W × 2,545mm H',
       tareWeight: '4,750 kg',
       maxPayload: '29,250 kg',
-      cubicCapacity: '67.5 m³',
+      cubicCapacity: '67.5 m3',
       floorType: 'Extruded Aluminium T-Bar Airflow Floor',
       material: 'Food-Grade Stainless Steel + High-Density Thermal Foam',
       doors: 'Twin Thermal-Sealed Insulated Rear Doors',
@@ -610,7 +610,7 @@ export const PRODUCTS: Product[] = [
     shippingClass: 'home',
     condition: 'New or Refurbished Shell',
     size: '20ft High Cube (6.06m × 2.44m)',
-    leadTime: '3–4 weeks build & QA ex Brisbane',
+    leadTime: '3-4 weeks build & QA ex Brisbane',
     shortDescription:
       'Fully insulated 15m² architectural studio with glazed sliding doors, kitchenette, ensuite bathroom, and split-system AC.',
     description:
@@ -656,7 +656,7 @@ export const PRODUCTS: Product[] = [
     shippingClass: 'home',
     condition: 'Brand New Expandable Module',
     size: '20ft Folded → 37m² Open',
-    leadTime: '2–3 weeks ex Brisbane QLD 4121',
+    leadTime: '2-3 weeks ex Brisbane QLD 4121',
     shortDescription:
       'Transported at standard 20ft width and unfolded on-site into a bright 37m² one- or two-bedroom Australian granny flat.',
     description:
@@ -710,7 +710,7 @@ export const PRODUCTS: Product[] = [
     shippingClass: 'home',
     condition: 'New or Refurbished Shell',
     size: '40ft High Cube (12.19m × 2.44m)',
-    leadTime: '4–5 weeks ex Brisbane QLD 4121',
+    leadTime: '4-5 weeks ex Brisbane QLD 4121',
     shortDescription:
       'Full 12.2m high-cube architectural residence featuring a private king bedroom, entertainer kitchen, and wide coastal glazing.',
     description:
@@ -739,7 +739,7 @@ export const PRODUCTS: Product[] = [
     id: 'bm-home-40-expandable',
     sku: 'BM-CH40-EXP',
     slug: '40ft-luxury-expandable-container-home',
-    name: '40ft Luxury Expandable Container Home (2–3 Bed)',
+    name: '40ft Luxury Expandable Container Home (2-3 Bed)',
     category: 'container-homes',
     price: 54990,
     defaultCondition: 'new',
@@ -756,7 +756,7 @@ export const PRODUCTS: Product[] = [
     shippingClass: 'home',
     condition: 'Brand New Luxury Expandable',
     size: '40ft Folded → 74m² Open',
-    leadTime: '4–6 weeks ex Brisbane QLD 4121',
+    leadTime: '4-6 weeks ex Brisbane QLD 4121',
     shortDescription:
       'Expansive 74m² two- or three-bedroom luxury modular home with stone island kitchen, laundry nook, and architectural finishes.',
     description:
@@ -824,7 +824,7 @@ export const PRODUCTS: Product[] = [
       internalDims: '2,250mm L × 2,200mm W × 1,350mm Water Depth',
       tareWeight: '1,850 kg (Dry)',
       maxPayload: '7,200 Litres Water Capacity',
-      cubicCapacity: '7.2 m³ Water Volume',
+      cubicCapacity: '7.2 m3 Water Volume',
       floorType: 'Insulated Fibreglass Shell Over Reinforced Steel Subframe',
       material: 'Marine Corten Steel + UV-Stabilised Fibreglass Interior',
       doors: 'Lockable Rear Filtration Plant Room Access Hatch',
@@ -859,7 +859,7 @@ export const PRODUCTS: Product[] = [
     shippingClass: 'pool',
     condition: 'New or Refurbished Shell',
     size: '20ft (6.06m × 2.44m × 1.5m)',
-    leadTime: '3–4 weeks ex Brisbane QLD 4121',
+    leadTime: '3-4 weeks ex Brisbane QLD 4121',
     shortDescription:
       'Turnkey 15,000L architectural backyard pool finished in matte charcoal steel with integrated filtration room and LED lighting.',
     description:
@@ -877,7 +877,7 @@ export const PRODUCTS: Product[] = [
       internalDims: '5,100mm L × 2,200mm W × 1,350mm Water Depth',
       tareWeight: '3,100 kg (Dry)',
       maxPayload: '15,000 Litres Water Capacity',
-      cubicCapacity: '15.0 m³ Water Volume',
+      cubicCapacity: '15.0 m3 Water Volume',
       floorType: 'Reinforced Marine Fibreglass Interior with Anti-Slip Steps',
       material: 'Heavy-Gauge Corten Steel + 2-Pack Marine Epoxy Finish',
       doors: 'Concealed Rear Filtration & Pump Access Doors',
@@ -912,7 +912,7 @@ export const PRODUCTS: Product[] = [
     shippingClass: 'pool',
     condition: 'New or Refurbished Shell',
     size: '40ft (12.19m × 2.44m × 1.5m)',
-    leadTime: '4–5 weeks ex Brisbane QLD 4121',
+    leadTime: '4-5 weeks ex Brisbane QLD 4121',
     shortDescription:
       'True 11-metre resort lap pool holding 30,000L with dual-pump commercial filtration, full-width lounge ledge, and LED array.',
     description:
@@ -930,7 +930,7 @@ export const PRODUCTS: Product[] = [
       internalDims: '11,050mm L × 2,200mm W × 1,350mm Water Depth',
       tareWeight: '5,400 kg (Dry)',
       maxPayload: '30,000 Litres Water Capacity',
-      cubicCapacity: '30.0 m³ Water Volume',
+      cubicCapacity: '30.0 m3 Water Volume',
       floorType: 'Commercial Gelcoat Fibreglass Liner + Full Lounge Bench',
       material: 'Structural Braced Corten Steel + Dual-Coat Marine Exterior',
       doors: 'Weatherproof Rear Plant Room Chamber',
@@ -969,9 +969,9 @@ export const PRODUCTS: Product[] = [
     shippingClass: 'standard',
     condition: 'New or Used Available',
     size: '20ft General Purpose (2.59m H)',
-    leadTime: 'In stock — 1–2 days Brisbane dispatch',
+    leadTime: 'In stock - 1-2 days Brisbane dispatch',
     shortDescription:
-      'Australia’s most versatile 20ft ISO Corten steel container—select Brand New (Single Trip) or inspected Used (Cargo Worthy) for your quote.',
+      'Australia\'s most versatile 20ft ISO Corten steel container-select Brand New (Single Trip) or inspected Used (Cargo Worthy) for your quote.',
     description:
       'Available in both Brand New (Single Trip) with factory lockbox and easy-open door handle, or Brisbane-inspected Used (Cargo Worthy) wind- and watertight grade. Ideal for residential storage, construction sites, farms, and commercial warehousing with rapid tilt-tray delivery.',
     highlights: [
@@ -987,7 +987,7 @@ export const PRODUCTS: Product[] = [
       internalDims: '5,898mm L × 2,352mm W × 2,393mm H',
       tareWeight: '2,230 kg',
       maxPayload: '28,250 kg',
-      cubicCapacity: '33.2 m³',
+      cubicCapacity: '33.2 m3',
       floorType: '28mm Structural Marine Plywood',
       material: 'Anti-Corrosive Corten-A Steel',
       doors: 'Twin End Cargo Doors with 4 Steel Locking Rods',
@@ -1015,20 +1015,20 @@ export const PRODUCTS: Product[] = [
         label: 'Used (Cargo Worthy WWT)',
         shortLabel: 'Used',
         price: 2790,
-        note: 'Inspected wind- & watertight 67.7m³ commercial bulk storage',
+        note: 'Inspected wind- & watertight 67.7m3 commercial bulk storage',
       },
     ],
     lengthFt: 40,
     shippingClass: 'standard',
     condition: 'New or Used Available',
     size: '40ft General Purpose (2.59m H)',
-    leadTime: 'In stock — 2–3 days Brisbane dispatch',
+    leadTime: 'In stock - 2-3 days Brisbane dispatch',
     shortDescription:
-      'High-capacity 67.7m³ 40ft standard-height ISO container available in Brand New Single Trip or inspected Used Cargo Worthy condition.',
+      'High-capacity 67.7m3 40ft standard-height ISO container available in Brand New Single Trip or inspected Used Cargo Worthy condition.',
     description:
       'Dependable 12.2-metre dry storage when height restrictions require a standard 2.59m roof line. Select Brand New (Single Trip) or Used (Cargo Worthy) directly on this page to calculate instant GST-inclusive side-loader delivery to your postcode.',
     highlights: [
-      '67.7m³ dry internal volume with standard 2.59m external height',
+      '67.7m3 dry internal volume with standard 2.59m external height',
       'Choose Brand New Single Trip ($5,390) or Used Cargo Worthy ($2,790)',
       'Inspected watertight door seals, solid marine floor & structural roof',
       'Dedicated 40ft side-loader delivery from Brisbane QLD 4121',
@@ -1039,7 +1039,7 @@ export const PRODUCTS: Product[] = [
       internalDims: '12,032mm L × 2,352mm W × 2,393mm H',
       tareWeight: '3,750 kg',
       maxPayload: '26,730 kg',
-      cubicCapacity: '67.7 m³',
+      cubicCapacity: '67.7 m3',
       floorType: '28mm Structural Marine Plywood',
       material: 'Anti-Corrosive Corten-A Steel',
       doors: 'Twin End Cargo Doors with 4 Steel Locking Rods',
@@ -1074,9 +1074,9 @@ export const PRODUCTS: Product[] = [
     shippingClass: 'standard',
     condition: 'New or Used Available',
     size: '10ft Compact (3.0m × 2.44m)',
-    leadTime: 'In stock — 1–2 days Brisbane dispatch',
+    leadTime: 'In stock - 1-2 days Brisbane dispatch',
     shortDescription:
-      'Half-length 10ft lockable steel container engineered for tight urban driveways, trade yards, and residential backyards—New or Used.',
+      'Half-length 10ft lockable steel container engineered for tight urban driveways, trade yards, and residential backyards-New or Used.',
     description:
       'Fits comfortably inside a single car space while providing 16 cubic metres of impregnable steel storage. Select Brand New or Used Refurbished condition when building your delivered quote.',
     highlights: [
@@ -1092,7 +1092,7 @@ export const PRODUCTS: Product[] = [
       internalDims: '2,831mm L × 2,352mm W × 2,393mm H',
       tareWeight: '1,300 kg',
       maxPayload: '8,860 kg',
-      cubicCapacity: '15.9 m³',
+      cubicCapacity: '15.9 m3',
       floorType: '28mm Structural Marine Plywood',
       material: 'Anti-Corrosive Corten-A Steel',
       doors: 'Twin End Cargo Doors with Security Lockbox',
@@ -1131,13 +1131,13 @@ export const PRODUCTS: Product[] = [
     shippingClass: 'standard',
     condition: 'New or Used Shell',
     size: '20ft (6.06m × 2.44m)',
-    leadTime: '1–2 weeks ex Brisbane QLD 4121',
+    leadTime: '1-2 weeks ex Brisbane QLD 4121',
     shortDescription:
       'Turnkey insulated 20ft commercial office with sliding glass entry, reverse-cycle AC, LED lighting, and 15A plug-in power.',
     description:
       'An architectural-grade portable office built for Queensland developers, civil contractors, and studio owners. Fully lined with 50mm insulated sandwich panels, commercial aluminium sliding glass doors, two lockable windows with security screens, reverse-cycle air conditioner, commercial vinyl plank flooring, and certified Australian RCD switchboard.',
     highlights: [
-      '15A caravan-style external inlet — plug in and operate on arrival',
+      '15A caravan-style external inlet - plug in and operate on arrival',
       '50mm insulated panel lining + split-system reverse-cycle AC',
       'Choose Brand New Shell ($12,990) or Used Refurbished Shell ($10,990)',
       'Compliant AS/NZS 3000 electrical certificate included',
@@ -1188,7 +1188,7 @@ export const PRODUCTS: Product[] = [
     shippingClass: 'standard',
     condition: 'Used PTI or New Available',
     size: '20ft Reefer (-30°C to +30°C)',
-    leadTime: '3–5 days pre-trip QA ex Brisbane',
+    leadTime: '3-5 days pre-trip QA ex Brisbane',
     shortDescription:
       'Food-grade stainless steel cold-storage container (-30°C to +30°C) with serviced Carrier or Thermo King refrigeration plant.',
     description:
@@ -1206,7 +1206,7 @@ export const PRODUCTS: Product[] = [
       internalDims: '5,444mm L × 2,294mm W × 2,276mm H',
       tareWeight: '3,080 kg',
       maxPayload: '27,400 kg',
-      cubicCapacity: '28.3 m³',
+      cubicCapacity: '28.3 m3',
       floorType: 'Aluminium T-Bar High-Airflow Floor',
       material: 'Stainless Steel Interior + Polyurethane Thermal Foam',
       doors: 'Insulated Twin Rear Doors with Thermal Seals',
@@ -1245,9 +1245,9 @@ export const PRODUCTS: Product[] = [
     shippingClass: 'standard',
     condition: 'New or Used Available',
     size: '20ft Bi-Fold Side Access',
-    leadTime: 'In stock — 2–3 days Brisbane dispatch',
+    leadTime: 'In stock - 2-3 days Brisbane dispatch',
     shortDescription:
-      '20ft container with full 5.7m bi-fold side doors plus standard end doors for unrestricted forklift loading—New or Used.',
+      '20ft container with full 5.7m bi-fold side doors plus standard end doors for unrestricted forklift loading-New or Used.',
     description:
       'Eliminate double-handling with unobstructed full-side access. Combines four articulated bi-fold side doors with standard end cargo doors, making it ideal for bulky industrial equipment, multi-pallet access, mobile showrooms, and hospitality pop-up bars.',
     highlights: [
@@ -1263,7 +1263,7 @@ export const PRODUCTS: Product[] = [
       internalDims: '5,898mm L × 2,287mm W × 2,293mm H',
       tareWeight: '3,120 kg',
       maxPayload: '27,360 kg',
-      cubicCapacity: '31.1 m³',
+      cubicCapacity: '31.1 m3',
       floorType: '28mm Structural Marine Plywood',
       material: 'Reinforced Corten-A Steel Frame',
       doors: 'Full-Length 4-Panel Bi-Fold Side Doors + End Cargo Doors',
@@ -1295,21 +1295,21 @@ export const PRODUCTS: Product[] = [
         label: 'Used (Cargo Worthy Insulated)',
         shortLabel: 'Used',
         price: 4290,
-        note: 'Weatherproof insulated stainless interior — ideal for condensation-free storage',
+        note: 'Weatherproof insulated stainless interior - ideal for condensation-free storage',
       },
     ],
     lengthFt: 20,
     shippingClass: 'standard',
     condition: 'New or Used Available',
     size: '20ft Thermal Insulated',
-    leadTime: 'In stock — 2–4 days Brisbane dispatch',
+    leadTime: 'In stock - 2-4 days Brisbane dispatch',
     shortDescription:
-      'Condensation-free 20ft insulated container protecting wine, furniture, electronics, and temperature-sensitive stock—New or Used.',
+      'Condensation-free 20ft insulated container protecting wine, furniture, electronics, and temperature-sensitive stock-New or Used.',
     description:
       'Built to neutralise extreme Australian summer heat and overnight condensation swings without requiring 3-phase power. Choose a Brand New thermal-lined container or an inspected Used heavy-gauge polyurethane insulated unit for wine cellaring, archival storage, timber, and dry commercial goods.',
     highlights: [
       '75mm high-density thermal insulation prevents internal condensation',
-      'No 3-phase power required — passive temperature-stabilised storage',
+      'No 3-phase power required - passive temperature-stabilised storage',
       'Choose Brand New ($6,990) or Used Cargo Worthy Insulated ($4,290)',
       'Weatherproof twin rear doors with heavy-duty perimeter thermal seals',
     ],
@@ -1320,7 +1320,7 @@ export const PRODUCTS: Product[] = [
       internalDims: '5,720mm L × 2,285mm W × 2,265mm H',
       tareWeight: '2,680 kg',
       maxPayload: '27,800 kg',
-      cubicCapacity: '29.6 m³',
+      cubicCapacity: '29.6 m3',
       floorType: 'Insulated Marine Ply or Aluminium T-Bar Floor',
       material: 'Corten Steel / Aluminium Outer + High-Density Thermal Core',
       doors: 'Insulated Twin Rear Doors with Compression Gasket Seals',
@@ -1356,13 +1356,13 @@ export const PRODUCTS: Product[] = [
     shippingClass: 'standard',
     condition: 'New or Used Available',
     size: '40ft High Cube Insulated (2.9m H)',
-    leadTime: 'In stock — 2–4 days Brisbane dispatch',
+    leadTime: 'In stock - 2-4 days Brisbane dispatch',
     shortDescription:
-      'Extra-tall 12.2m High Cube thermal insulated container for bulk dry goods, pallets, and humidity-sensitive stock—New or Used.',
+      'Extra-tall 12.2m High Cube thermal insulated container for bulk dry goods, pallets, and humidity-sensitive stock-New or Used.',
     description:
       'Combines full 2.90m High Cube vertical capacity with high-R-value polyurethane thermal wall and ceiling insulation. Engineered to keep agricultural produce, commercial stock, and machinery dry and temperature-moderated year-round across Queensland and interstate sites.',
     highlights: [
-      '2.90m High Cube profile with ~67m³ insulated internal volume',
+      '2.90m High Cube profile with ~67m3 insulated internal volume',
       'Eliminates container sweat and protects sensitive commercial stock',
       'Choose Brand New ($9,990) or Used Cargo Worthy ($5,990)',
       'Hygienic easy-wash interior walls and lockable insulated rear doors',
@@ -1374,7 +1374,7 @@ export const PRODUCTS: Product[] = [
       internalDims: '11,580mm L × 2,290mm W × 2,540mm H',
       tareWeight: '4,280 kg',
       maxPayload: '29,720 kg',
-      cubicCapacity: '67.4 m³',
+      cubicCapacity: '67.4 m3',
       floorType: 'Insulated Reinforced Deck / Aluminium T-Bar',
       material: 'Stainless Steel Interior + 75mm Polyurethane Thermal Foam',
       doors: 'Insulated Twin Rear Doors with Dual Locking Bars',
@@ -1409,13 +1409,13 @@ export const PRODUCTS: Product[] = [
     shippingClass: 'standard',
     condition: 'Used CW or Refurbished Blanked-Off',
     size: '20ft Non-Operating Reefer (NOR)',
-    leadTime: 'In stock — 2–3 days Brisbane dispatch',
+    leadTime: 'In stock - 2-3 days Brisbane dispatch',
     shortDescription:
       'Authentic insulated ex-reefer container (NOR) with food-grade 304 stainless steel interior and T-bar floor for ultra-cost-effective thermal storage.',
     description:
       'A Non-Operating Reefer (NOR) delivers all the structural strength, food-grade stainless steel walls, and thick closed-cell polyurethane insulation of a refrigerated container at a fraction of the price. Choose a standard Cargo Worthy NOR or our Refurbished Blanked-Off edition with the front refrigeration plant cleanly removed and sealed.',
     highlights: [
-      'Food-grade 304 stainless steel interior walls — vermin & rust proof',
+      'Food-grade 304 stainless steel interior walls - vermin & rust proof',
       'Heavy-duty extruded aluminium T-bar floor with built-in washout drains',
       'Choose Used Cargo Worthy NOR ($3,790) or Refurbished Blanked-Off ($4,990)',
       'Superior thermal stability for farm sheds, breweries, honey, and archives',
@@ -1427,7 +1427,7 @@ export const PRODUCTS: Product[] = [
       internalDims: '5,444mm L × 2,294mm W × 2,276mm H',
       tareWeight: '2,890 kg',
       maxPayload: '27,590 kg',
-      cubicCapacity: '28.3 m³',
+      cubicCapacity: '28.3 m3',
       floorType: 'Extruded Aluminium T-Bar Drainage Floor',
       material: 'Stainless Steel Interior + Polyurethane Insulated Shell',
       doors: 'Heavy-Duty Insulated Rear Doors with Thermal Compression Seals',
@@ -1463,13 +1463,13 @@ export const PRODUCTS: Product[] = [
     shippingClass: 'standard',
     condition: 'Used CW or Refurbished Blanked-Off',
     size: '40ft High Cube NOR (2.9m H)',
-    leadTime: 'In stock — 2–3 days Brisbane dispatch',
+    leadTime: 'In stock - 2-3 days Brisbane dispatch',
     shortDescription:
-      'Massive 12.2m High Cube Non-Operating Reefer (NOR) offering 67.5m³ of stainless-lined insulated storage at dry-box economics.',
+      'Massive 12.2m High Cube Non-Operating Reefer (NOR) offering 67.5m3 of stainless-lined insulated storage at dry-box economics.',
     description:
-      'Our highest-value insulated storage solution in Australia. This 40ft High Cube Non-Operating Reefer features thick foam-injected walls, food-safe stainless steel lining, and 2.90m High Cube clearance—popular with wineries, agricultural co-ops, and logistics yards needing passive cool dry storage.',
+      'Our highest-value insulated storage solution in Australia. This 40ft High Cube Non-Operating Reefer features thick foam-injected walls, food-safe stainless steel lining, and 2.90m High Cube clearance-popular with wineries, agricultural co-ops, and logistics yards needing passive cool dry storage.',
     highlights: [
-      '67.5m³ thermal-stabilised stainless steel interior without running costs',
+      '67.5m3 thermal-stabilised stainless steel interior without running costs',
       '2.90m High Cube height accommodates double-stacked pallets effortlessly',
       'Choose Used Cargo Worthy ($5,290) or Refurbished Blanked-Off ($6,790)',
       'Delivered nationwide via 40ft side-loader from Brisbane QLD 4121',
@@ -1481,7 +1481,7 @@ export const PRODUCTS: Product[] = [
       internalDims: '11,583mm L × 2,294mm W × 2,544mm H',
       tareWeight: '4,420 kg',
       maxPayload: '29,580 kg',
-      cubicCapacity: '67.5 m³',
+      cubicCapacity: '67.5 m3',
       floorType: 'Extruded Aluminium T-Bar High-Load Floor',
       material: 'Stainless Steel Interior + Closed-Cell Polyurethane Insulation',
       doors: 'Twin Insulated Rear Doors with Thermal Seals',
@@ -1520,7 +1520,7 @@ export const PRODUCTS: Product[] = [
     shippingClass: 'standard',
     condition: 'New or Used Available',
     size: '20ft Collapsible Flat Rack',
-    leadTime: 'In stock — 2–4 days Brisbane dispatch',
+    leadTime: 'In stock - 2-4 days Brisbane dispatch',
     shortDescription:
       'Heavy-duty 20ft collapsible ISO flat rack with spring-assisted folding end walls and 31,200 kg payload for out-of-gauge plant and machinery.',
     description:
@@ -1541,7 +1541,7 @@ export const PRODUCTS: Product[] = [
       cubicCapacity: 'Open-Side / Open-Top Deck Platform',
       floorType: '45mm Heavy-Duty Keruing Hardwood Timber Deck',
       material: 'High-Tensile Corten Steel I-Beam Chassis & End Bulkheads',
-      doors: 'Collapsible End Walls — Full Open Sides & Top',
+      doors: 'Collapsible End Walls - Full Open Sides & Top',
     },
     featured: false,
   },
@@ -1563,26 +1563,26 @@ export const PRODUCTS: Product[] = [
       },
       {
         id: 'used',
-        label: ‘Used (Cargo Worthy)’,
-        shortLabel: ‘Used’,
+        label: 'Used (Cargo Worthy)',
+        shortLabel: 'Used',
         price: 7290,
-        note: ‘CSC export-certified used 40ft flat rack inspected in Brisbane’,
+        note: 'CSC export-certified used 40ft flat rack inspected in Brisbane',
       },
     ],
     lengthFt: 40,
     isHighCube: true,
-    shippingClass: ‘oversize’,
-    condition: ‘New or Used Available’,
-    size: ‘40ft High Cube Flat Rack’,
-    leadTime: ‘In stock — 3–5 days Brisbane dispatch’,
+    shippingClass: 'oversize',
+    condition: 'New or Used Available',
+    size: '40ft High Cube Flat Rack',
+    leadTime: 'In stock - 3-5 days Brisbane dispatch',
     shortDescription:
-      ‘40ft High Cube heavy-duty collapsible flat rack (40,000 kg payload) for oversized civil plant, yachts, structural steel, and modular exports.’,
+      '40ft High Cube heavy-duty collapsible flat rack (40,000 kg payload) for oversized civil plant, yachts, structural steel, and modular exports.',
     description:
-      ‘Built for Australia’s toughest heavy-lift and out-of-gauge shipping requirements. Our 40ft High Cube Collapsible Flat Rack carries a 45,000 kg maximum gross rating, spring-balanced folding bulkheads, recessed twistlocks, and gooseneck tunnel compatibility for interstate and international freight.’,
+      'Built for Australia\'s toughest heavy-lift and out-of-gauge shipping requirements. Our 40ft High Cube Collapsible Flat Rack carries a 45,000 kg maximum gross rating, spring-balanced folding bulkheads, recessed twistlocks, and gooseneck tunnel compatibility for interstate and international freight.',
     highlights: [
-      ‘40,000 kg rated payload capacity for heavy mining & industrial plant’,
-      ‘Collapsible end walls with heavy-duty locking pins & lashing D-rings’,
-      ‘Choose Brand New Single Trip ($11,990) or Used Cargo Worthy ($7,290)’,
+      '40,000 kg rated payload capacity for heavy mining & industrial plant',
+      'Collapsible end walls with heavy-duty locking pins & lashing D-rings',
+      'Choose Brand New Single Trip ($11,990) or Used Cargo Worthy ($7,290)',
       'Valid CSC plate option available for international maritime export',
     ],
     badge: '40ft Heavy Lift',
@@ -1595,7 +1595,7 @@ export const PRODUCTS: Product[] = [
       cubicCapacity: '12.2m Heavy Open Platform',
       floorType: '50mm Structural Hardwood Timber + Steel Cross-Members',
       material: 'Reinforced Corten Steel Main Girders & Folding End Walls',
-      doors: 'Collapsible End Bulkheads — Unrestricted Side & Overhead Access',
+      doors: 'Collapsible End Bulkheads - Unrestricted Side & Overhead Access',
     },
     featured: false,
   },
@@ -1627,9 +1627,9 @@ export const PRODUCTS: Product[] = [
     shippingClass: 'standard',
     condition: 'New or Used Available',
     size: '20ft Open Top (Crane Loadable)',
-    leadTime: 'In stock — 2–4 days Brisbane dispatch',
+    leadTime: 'In stock - 2-4 days Brisbane dispatch',
     shortDescription:
-      '20ft open-top ISO container with removable galvanised roof bows, swing-out rear door header, and weatherproof tarpaulin—New or Used.',
+      '20ft open-top ISO container with removable galvanised roof bows, swing-out rear door header, and weatherproof tarpaulin-New or Used.',
     description:
       'Designed specifically for overhead gantry crane loading and tall cargo that cannot pass through standard rear doors. Features a pivoting rear header bar, removable steel roof bows, lashing bars along top and bottom side rails, and a TIR-compliant heavy-duty tarpaulin cover.',
     highlights: [
@@ -1645,7 +1645,7 @@ export const PRODUCTS: Product[] = [
       internalDims: '5,898mm L × 2,352mm W × 2,348mm H',
       tareWeight: '2,360 kg',
       maxPayload: '28,120 kg',
-      cubicCapacity: '32.5 m³ (Roof Opening: 5,488mm × 2,230mm)',
+      cubicCapacity: '32.5 m3 (Roof Opening: 5,488mm × 2,230mm)',
       floorType: '28mm Structural Marine Plywood',
       material: 'Corten-A Steel Walls + Removable Galvanised Roof Bows',
       doors: 'Twin Rear Cargo Doors + Swing-Out Header Bar + Removable Tarp',
@@ -1680,9 +1680,9 @@ export const PRODUCTS: Product[] = [
     shippingClass: 'standard',
     condition: 'New or Used Available',
     size: '40ft Open Top (Crane Loadable)',
-    leadTime: 'In stock — 2–4 days Brisbane dispatch',
+    leadTime: 'In stock - 2-4 days Brisbane dispatch',
     shortDescription:
-      '12.2m open-top container for crane-loaded industrial machinery, bulk timber, scrap metal, and over-height freight—New or Used.',
+      '12.2m open-top container for crane-loaded industrial machinery, bulk timber, scrap metal, and over-height freight-New or Used.',
     description:
       'Provides an 11.5-metre clear overhead aperture for fast crane loading of tall plant, pipes, glass crates, or bulk recyclables. Complete with removable galvanised roof bows, hinged rear door header beam, reinforced floor cross-members, and heavy-duty tarpaulin.',
     highlights: [
@@ -1698,7 +1698,7 @@ export const PRODUCTS: Product[] = [
       internalDims: '12,032mm L × 2,352mm W × 2,348mm H',
       tareWeight: '3,850 kg',
       maxPayload: '26,630 kg',
-      cubicCapacity: '66.4 m³ (Roof Opening: 11,585mm × 2,230mm)',
+      cubicCapacity: '66.4 m3 (Roof Opening: 11,585mm × 2,230mm)',
       floorType: '28mm Structural Marine Plywood',
       material: 'Corten-A Steel Body + Removable Roof Bows & Heavy PVC Tarp',
       doors: 'Twin Rear Cargo Doors + Hinged Swing-Out Header + Tarpaulin Roof',
@@ -1714,7 +1714,7 @@ export const FAQS = [
   },
   {
     q: 'What is the difference between a Standard container and a High Cube container?',
-    a: 'High Cube containers are 2,896mm (9ft 6in) tall externally compared to 2,591mm (8ft 6in) for General Purpose containers—providing an extra 305mm (1 full foot) of internal headroom. Both 20ft High Cube (37.4m³) and 40ft High Cube (76.4m³) units are stocked in Brisbane in Brand New and Used Cargo Worthy grades.',
+    a: 'High Cube containers are 2,896mm (9ft 6in) tall externally compared to 2,591mm (8ft 6in) for General Purpose containers-providing an extra 305mm (1 full foot) of internal headroom. Both 20ft High Cube (37.4m3) and 40ft High Cube (76.4m3) units are stocked in Brisbane in Brand New and Used Cargo Worthy grades.',
   },
   {
     q: 'Do all listed prices include 10% Australian GST?',
@@ -1722,7 +1722,7 @@ export const FAQS = [
   },
   {
     q: 'Can I add two or more different container types to one quote?',
-    a: 'Yes. Add any combination of containers—for example a 40ft High Cube (Used) alongside a 20ft Architectural Studio Home (New)—into your Quote Cart. Our automated quoting system reads every model and chosen condition, applies combined-load transport efficiencies where eligible, calculates GST and postcode delivery, and emails you a complete delivered quote automatically.',
+    a: 'Yes. Add any combination of containers-for example a 40ft High Cube (Used) alongside a 20ft Architectural Studio Home (New)-into your Quote Cart. Our automated quoting system reads every model and chosen condition, applies combined-load transport efficiencies where eligible, calculates GST and postcode delivery, and emails you a complete delivered quote automatically.',
   },
   {
     q: 'How is delivery calculated from Brisbane QLD 4121?',
@@ -1743,7 +1743,7 @@ export const BLOG_POSTS = [
     date: '2026-04-12',
     readTime: '6 min read',
     image: '/images/standard-container.jpg',
-    content: `Understanding the true landed cost of a shipping container in Australia requires looking at two figures together: the GST-inclusive container price (Brand New Single Trip vs Used Cargo Worthy) and the site-specific unloading transport cost.\n\n### Current Australian Market Benchmarks (Inc. 10% GST)\n\n- **20ft General Purpose**: $2,695 Used / $4,180 Brand New.\n- **20ft High Cube (2.9m H)**: $3,080 Used / $4,620 Brand New.\n- **40ft High Cube (2.9m H)**: $3,630 Used / $6,490 Brand New.\n- **20ft Architectural Studio Home**: $26,950 New Shell / $24,200 Refurbished Shell.\n- **20ft Family Container Pool**: $22,900 AUD Inc. GST.\n\n### Brisbane QLD 4121 Delivery Rates\n\nBrisbane Metro 20ft tilt-tray deliveries start at $385 Inc. GST, expanding to $595 across the Gold Coast and Sunshine Coast, and $2,350–$2,950 for interstate NSW and Victoria linehaul.`,
+    content: `Understanding the true landed cost of a shipping container in Australia requires looking at two figures together: the GST-inclusive container price (Brand New Single Trip vs Used Cargo Worthy) and the site-specific unloading transport cost.\n\n### Current Australian Market Benchmarks (Inc. 10% GST)\n\n- **20ft General Purpose**: $2,695 Used / $4,180 Brand New.\n- **20ft High Cube (2.9m H)**: $3,080 Used / $4,620 Brand New.\n- **40ft High Cube (2.9m H)**: $3,630 Used / $6,490 Brand New.\n- **20ft Architectural Studio Home**: $26,950 New Shell / $24,200 Refurbished Shell.\n- **20ft Family Container Pool**: $22,900 AUD Inc. GST.\n\n### Brisbane QLD 4121 Delivery Rates\n\nBrisbane Metro 20ft tilt-tray deliveries start at $385 Inc. GST, expanding to $595 across the Gold Coast and Sunshine Coast, and $2,350-$2,950 for interstate NSW and Victoria linehaul.`,
   },
   {
     slug: 'architectural-container-homes-australia-guide',
@@ -1753,7 +1753,7 @@ export const BLOG_POSTS = [
     date: '2026-04-04',
     readTime: '7 min read',
     image: '/images/hero-container-home.jpg',
-    content: `Architectural shipping container homes have matured into a serious Australian housing and studio solution—offering factory-controlled precision, structural Corten steel durability, and dramatically faster timelines than traditional timber-frame construction.\n\n### Choosing the Right Format\n\n1. **20ft Architectural Studio (15m²)**: High Cube 2.9m shell ideal for home offices, teenage retreats, and coastal guest cabins.\n2. **20ft Expandable Granny Flat (37m²)**: Ships at standard 2.4m transport width and unfolds laterally on-site into a full one- or two-bedroom residence.\n3. **40ft High Cube Residence (30m²)**: Offers soaring 2.63m internal ceilings and a continuous 12-metre coastal glass facade ideal for pairing with spotted gum decking.`,
+    content: `Architectural shipping container homes have matured into a serious Australian housing and studio solution-offering factory-controlled precision, structural Corten steel durability, and dramatically faster timelines than traditional timber-frame construction.\n\n### Choosing the Right Format\n\n1. **20ft Architectural Studio (15m²)**: High Cube 2.9m shell ideal for home offices, teenage retreats, and coastal guest cabins.\n2. **20ft Expandable Granny Flat (37m²)**: Ships at standard 2.4m transport width and unfolds laterally on-site into a full one- or two-bedroom residence.\n3. **40ft High Cube Residence (30m²)**: Offers soaring 2.63m internal ceilings and a continuous 12-metre coastal glass facade ideal for pairing with spotted gum decking.`,
   },
   {
     slug: 'tilt-tray-vs-side-loader-vs-crane-delivery',
@@ -1763,7 +1763,7 @@ export const BLOG_POSTS = [
     date: '2026-03-22',
     readTime: '5 min read',
     image: '/images/site-office-container.jpg',
-    content: `Selecting the right delivery vehicle ensures your Standard container, 2.9m High Cube, pool, or architectural home lands smoothly on its first attempt.\n\n### 1. Tilt-Tray Delivery (10ft & 20ft Units)\nRequires firm level access and 15–18 metres of straight clearance in front of the landing pad, plus 5.2 metres overhead clearance for High Cube units.\n\n### 2. Side-Loader Delivery (20ft, 40ft & Combined Loads)\nMandatory for all 40ft High Cube containers. Lifts the container parallel to the truck onto the passenger side.\n\n### 3. Franna / Hiab Crane Placement (Pools & Container Homes)\nRecommended whenever lifting over fences, sloping coastal blocks, or precision-placing a container pool or studio onto pre-set piers.`,
+    content: `Selecting the right delivery vehicle ensures your Standard container, 2.9m High Cube, pool, or architectural home lands smoothly on its first attempt.\n\n### 1. Tilt-Tray Delivery (10ft & 20ft Units)\nRequires firm level access and 15-18 metres of straight clearance in front of the landing pad, plus 5.2 metres overhead clearance for High Cube units.\n\n### 2. Side-Loader Delivery (20ft, 40ft & Combined Loads)\nMandatory for all 40ft High Cube containers. Lifts the container parallel to the truck onto the passenger side.\n\n### 3. Franna / Hiab Crane Placement (Pools & Container Homes)\nRecommended whenever lifting over fences, sloping coastal blocks, or precision-placing a container pool or studio onto pre-set piers.`,
   },
 ];
 
