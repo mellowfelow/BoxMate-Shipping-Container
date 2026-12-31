@@ -15,6 +15,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/contact/',
     '/blog/',
     '/search/',
+    '/compare/',
   ].map((path) => ({
     url: `${baseUrl}${path || '/'}`,
     lastModified: now,

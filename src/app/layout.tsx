@@ -83,6 +83,12 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         suppressHydrationWarning
         className="bg-[#F7F6F2] text-[#141C18] font-sans antialiased selection:bg-[#A67C52]/20 selection:text-[#141C18]"
       >
+        <a
+          href="#main"
+          className="sr-only focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-[100] focus:bg-[#141C18] focus:text-white focus:px-4 focus:py-2 focus:text-sm focus:font-semibold"
+        >
+          Skip to main content
+        </a>
         <CartProvider>{children}</CartProvider>
       </body>
     </html>

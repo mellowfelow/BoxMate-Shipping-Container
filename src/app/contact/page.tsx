@@ -129,10 +129,11 @@ export default function ContactPage() {
 
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                   <div>
-                    <label className="block text-[11px] font-semibold uppercase tracking-[0.14em] text-[#5E6762] mb-1">
+                    <label htmlFor="contact-name" className="block text-[11px] font-semibold uppercase tracking-[0.14em] text-[#5E6762] mb-1">
                       Name *
                     </label>
                     <input
+                      id="contact-name"
                       type="text"
                       required
                       value={name}
@@ -141,10 +142,11 @@ export default function ContactPage() {
                     />
                   </div>
                   <div>
-                    <label className="block text-[11px] font-semibold uppercase tracking-[0.14em] text-[#5E6762] mb-1">
+                    <label htmlFor="contact-phone" className="block text-[11px] font-semibold uppercase tracking-[0.14em] text-[#5E6762] mb-1">
                       Phone
                     </label>
                     <input
+                      id="contact-phone"
                       type="tel"
                       value={phone}
                       onChange={(e) => setPhone(e.target.value)}
@@ -154,10 +156,11 @@ export default function ContactPage() {
                 </div>
 
                 <div>
-                  <label className="block text-[11px] font-semibold uppercase tracking-[0.14em] text-[#5E6762] mb-1">
+                  <label htmlFor="contact-email" className="block text-[11px] font-semibold uppercase tracking-[0.14em] text-[#5E6762] mb-1">
                     Email Address *
                   </label>
                   <input
+                    id="contact-email"
                     type="email"
                     required
                     value={email}
@@ -167,10 +170,11 @@ export default function ContactPage() {
                 </div>
 
                 <div>
-                  <label className="block text-[11px] font-semibold uppercase tracking-[0.14em] text-[#5E6762] mb-1">
+                  <label htmlFor="contact-subject" className="block text-[11px] font-semibold uppercase tracking-[0.14em] text-[#5E6762] mb-1">
                     Subject
                   </label>
                   <input
+                    id="contact-subject"
                     type="text"
                     value={subject}
                     onChange={(e) => setSubject(e.target.value)}
@@ -179,10 +183,11 @@ export default function ContactPage() {
                 </div>
 
                 <div>
-                  <label className="block text-[11px] font-semibold uppercase tracking-[0.14em] text-[#5E6762] mb-1">
+                  <label htmlFor="contact-message" className="block text-[11px] font-semibold uppercase tracking-[0.14em] text-[#5E6762] mb-1">
                     Message *
                   </label>
                   <textarea
+                    id="contact-message"
                     rows={5}
                     required
                     value={message}

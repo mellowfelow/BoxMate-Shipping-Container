@@ -237,6 +237,7 @@ export default function Nav({
             onClick={() => setMobileOpen((prev) => !prev)}
             className="lg:hidden p-2 text-[#141C18] hover:text-[#A67C52] cursor-pointer"
             aria-label="Toggle Menu"
+            aria-expanded={mobileOpen}
           >
             {mobileOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
           </button>
