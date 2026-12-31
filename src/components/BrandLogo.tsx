@@ -14,10 +14,10 @@ export default function BrandLogo({
   const isDarkSurface = variant === 'dark';
 
   return (
-    <span className="inline-flex items-center gap-3 shrink-0 group">
+    <span className="inline-flex items-center gap-2 sm:gap-3 shrink-0 group">
       <span
         className={`relative shrink-0 overflow-hidden border transition-colors ${
-          compact ? 'w-9 h-9' : 'w-11 h-11'
+          compact ? 'w-9 h-9' : 'w-9 h-9 sm:w-11 sm:h-11'
         } ${
           isDarkSurface
             ? 'border-[#C89D6C]/45 bg-[#141C18] group-hover:border-[#C89D6C]'
@@ -37,7 +37,7 @@ export default function BrandLogo({
       <span className="flex flex-col leading-none">
         <span
           className={`font-display font-semibold uppercase tracking-[0.12em] whitespace-nowrap transition-colors ${
-            compact ? 'text-xl' : 'text-2xl'
+            compact ? 'text-xl' : 'text-lg sm:text-2xl'
           } ${
             isDarkSurface
               ? 'text-white group-hover:text-[#D7B184]'
@@ -48,7 +48,7 @@ export default function BrandLogo({
         </span>
         {!compact && (
           <span
-            className={`mt-1 text-[9px] font-sans font-semibold uppercase tracking-[0.26em] whitespace-nowrap ${
+            className={`mt-1 text-[9px] font-sans font-semibold uppercase tracking-[0.26em] whitespace-nowrap hidden sm:block ${
               isDarkSurface ? 'text-[#C89D6C]' : 'text-[#8C6843]'
             }`}
           >

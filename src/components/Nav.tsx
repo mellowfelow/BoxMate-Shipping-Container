@@ -94,7 +94,7 @@ export default function Nav({
 
   return (
     <header className="sticky top-0 z-40 bg-[#F7F6F2]/95 backdrop-blur-md border-b border-[#E4E0D6]">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between gap-6">
+      <div className="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 h-16 sm:h-20 flex items-center justify-between gap-2 sm:gap-6">
         {/* Zone 1: Professional Brand Lockup */}
         <Link href="/" aria-label={SITE.name}>
           <BrandLogo variant="light" />
@@ -223,10 +223,10 @@ export default function Nav({
           <button
             type="button"
             onClick={handleOpenCart}
-            className="inline-flex items-center gap-2.5 bg-[#141C18] hover:bg-[#A67C52] text-[#F7F6F2] text-xs font-semibold uppercase tracking-[0.15em] px-5 py-3 transition-colors cursor-pointer whitespace-nowrap"
+            className="inline-flex items-center gap-1.5 sm:gap-2.5 bg-[#141C18] hover:bg-[#A67C52] text-[#F7F6F2] text-xs font-semibold uppercase tracking-[0.15em] px-3 sm:px-5 py-2.5 sm:py-3 transition-colors cursor-pointer whitespace-nowrap"
           >
             <ShoppingBag className="w-4 h-4" />
-            <span>Quote Cart</span>
+            <span className="hidden sm:inline">Quote Cart</span>
             <span className="font-mono text-xs bg-white/15 px-1.5 py-0.5 tabular-nums">
               {count}
             </span>
