@@ -85,7 +85,7 @@ export const SITE = {
   primaryKeyword: 'shipping containers for sale',
   tagline: 'Shipping Containers for Sale Australia - High Cubes, Homes & Pools',
   description:
-    'Shipping containers for sale across Australia. Buy new and used 10ft, 20ft and 40ft standard and high cube containers, homes, pools and site offices. Prices from $2,090. Free quotes.',
+    'Shipping containers for sale across Australia. New and used 10ft, 20ft and 40ft containers, homes, pools and site offices from $2,090 Inc. GST.',
   primaryColor: '#141C18', // Deep Australian Eucalyptus Charcoal
   accentColor: '#A67C52', // Brushed Ochre / Australian Brass
   surfaceColor: '#F7F6F2', // Warm Coastal Limestone
@@ -285,9 +285,9 @@ export const CATEGORIES: Category[] = [
     description:
       'Architectural 20ft studios, 40ft high-cube residences, and expandable granny flats built for Australian living.',
     image: '/images/luxury-container-home.jpg',
-    seoTitle: 'Container Homes for Sale Australia | Shipping Container Houses | Box Mate',
+    seoTitle: 'Container Homes for Sale Australia | Shipping Container Houses',
     seoDescription:
-      'Buy shipping container homes from studio to 4-bedroom designs. Affordable, architecturally designed container houses. Prices from $24,990 ex GST. Delivered Australia-wide.',
+      'Buy shipping container homes from studio to 4-bedroom designs. Architecturally designed container houses from $24,990 Inc. GST. Delivered Australia-wide.',
   },
   {
     slug: 'high-cube-containers',
@@ -296,9 +296,9 @@ export const CATEGORIES: Category[] = [
     description:
       'Extra-tall 2.9m (9ft 6in) 20ft and 40ft High Cube ISO containers-305mm extra internal headroom in Brand New or Used Cargo Worthy condition.',
     image: '/images/standard-container.jpg',
-    seoTitle: 'High Cube Shipping Containers for Sale | 20ft & 40ft | Box Mate',
+    seoTitle: 'High Cube Shipping Containers for Sale | 20ft & 40ft',
     seoDescription:
-      'Buy 20ft and 40ft high cube shipping containers with extra height. New and used from $3,490 ex GST. 9ft 6in tall. Australia-wide delivery.',
+      'Buy 20ft and 40ft high cube shipping containers with extra height. New and used from $3,490 Inc. GST. 9ft 6in tall. Australia-wide delivery.',
   },
   {
     slug: 'container-pools',
@@ -307,9 +307,9 @@ export const CATEGORIES: Category[] = [
     description:
       'Turnkey 10ft, 20ft, and 40ft steel shipping container pools engineered with commercial filtration for rapid backyard installation.',
     image: '/images/container-pool.jpg',
-    seoTitle: 'Container Pools for Sale Australia | Shipping Container Swimming Pools | Box Mate',
+    seoTitle: 'Container Pools for Sale Australia | Shipping Container Swimming Pools',
     seoDescription:
-      'Buy shipping container swimming pools installed Australia-wide. Plunge, lap and family pools from $14,990 ex GST. Fully fitted with filtration, heating and lighting.',
+      'Buy shipping container swimming pools installed Australia-wide. Plunge, lap and family pools from $14,990 Inc. GST. Filtration, heating and lighting included.',
   },
   {
     slug: 'standard-containers',
@@ -318,7 +318,7 @@ export const CATEGORIES: Category[] = [
     description:
       '10ft, 20ft, and 40ft General Purpose ISO shipping containers-select Brand New Single Trip or inspected Used Cargo Worthy.',
     image: '/images/standard-container.jpg',
-    seoTitle: '10ft, 20ft & 40ft Standard Shipping Containers for Sale Australia | Box Mate',
+    seoTitle: '10ft, 20ft & 40ft Standard Shipping Containers for Sale Australia',
     seoDescription:
       'New single-trip and used cargo-worthy 10ft, 20ft, and 40ft shipping containers for sale. All prices Inc. GST with fast tilt-tray & side-loader delivery.',
   },
@@ -329,9 +329,9 @@ export const CATEGORIES: Category[] = [
     description:
       'Insulated 20ft and 40ft High Cube commercial site offices and bespoke structural container modifications built to brief.',
     image: '/images/site-office-container.jpg',
-    seoTitle: 'Container Site Offices for Sale | Shipping Container Modifications | Box Mate',
+    seoTitle: 'Container Site Offices for Sale | Shipping Container Modifications',
     seoDescription:
-      'Buy portable container site offices and custom modifications for construction, events and business. Office fit-outs, workshops. Prices from $8,990 ex GST. Australia-wide.',
+      'Buy portable container site offices and custom modifications for construction, events and business. Prices from $8,990 Inc. GST. Australia-wide delivery.',
   },
   {
     slug: 'refrigerated-reefers',
@@ -340,9 +340,9 @@ export const CATEGORIES: Category[] = [
     description:
       'Operational 20ft & 40ft refrigerated reefers (-30°C to +30°C), thermal insulated containers, and food-grade Non-Operating Reefers (NOR) in New or Used grades.',
     image: '/images/insulated-nor-container.jpg',
-    seoTitle: 'Refrigerated Containers for Sale Australia | Reefer Shipping Containers | Box Mate',
+    seoTitle: 'Refrigerated Containers for Sale Australia | Reefer Shipping Containers',
     seoDescription:
-      'Buy refrigerated shipping containers and insulated containers. Working reefer units, insulated storage, NOR containers. Prices from $3,790 ex GST. Australia-wide delivery.',
+      'Buy refrigerated shipping containers and insulated containers. Working reefer units, insulated storage, NOR containers. From $3,790 Inc. GST. Australia-wide delivery.',
   },
   {
     slug: 'side-opening-specialized',
@@ -351,9 +351,9 @@ export const CATEGORIES: Category[] = [
     description:
       'Collapsible 20ft & 40ft Flat Racks, crane-loadable Open Top containers with tarpaulins, and full bi-fold Side-Opening containers-New or Used.',
     image: '/images/flat-rack-container.jpg',
-    seoTitle: 'Side Opening Shipping Containers for Sale | Flat Rack & Open Top | Box Mate',
+    seoTitle: 'Side Opening Shipping Containers for Sale | Flat Rack & Open Top',
     seoDescription:
-      'Buy side opening, flat rack and open top shipping containers in 20ft and 40ft sizes. Full side access, collapsible frames, open loading. From $6,490 ex GST. Australia-wide.',
+      'Buy side opening, flat rack and open top shipping containers in 20ft and 40ft. Full side access, collapsible frames. From $6,490 Inc. GST. Australia-wide.',
   },
 ];
 
@@ -1143,8 +1143,8 @@ export const PRODUCTS: Product[] = [
     badge: 'Secure Storage',
     images: ['/images/standard-container.jpg'],
     specs: {
-      externalDims: '6,058mm L x 2,438mm W x 2,591mm H',
-      internalDims: '5,898mm L x 2,352mm W x 2,393mm H',
+      externalDims: '6,058mm L × 2,438mm W × 2,591mm H',
+      internalDims: '5,898mm L × 2,352mm W × 2,393mm H',
       tareWeight: '2,230 kg',
       maxPayload: '21,770 kg',
       cubicCapacity: '33.2 m3',
@@ -1255,8 +1255,8 @@ export const PRODUCTS: Product[] = [
     badge: 'Workshop Ready',
     images: ['/images/standard-container.jpg'],
     specs: {
-      externalDims: '6,058mm L x 2,438mm W x 2,591mm H',
-      internalDims: '5,898mm L x 2,352mm W x 2,393mm H',
+      externalDims: '6,058mm L × 2,438mm W × 2,591mm H',
+      internalDims: '5,898mm L × 2,352mm W × 2,393mm H',
       tareWeight: '2,500 kg',
       maxPayload: 'Workshop Rated',
       cubicCapacity: '33.2 m3',
@@ -1303,8 +1303,8 @@ export const PRODUCTS: Product[] = [
     badge: 'Hospitality Ready',
     images: ['/images/site-office-container.jpg'],
     specs: {
-      externalDims: '6,058mm L x 2,438mm W x 2,591mm H',
-      internalDims: '5,860mm L x 2,260mm W x 2,340mm H',
+      externalDims: '6,058mm L × 2,438mm W × 2,591mm H',
+      internalDims: '5,860mm L × 2,260mm W × 2,340mm H',
       tareWeight: '2,900 kg',
       maxPayload: 'Commercial Hospitality Rated',
       cubicCapacity: '14.4 m2 Service Area',

@@ -8,7 +8,7 @@ Adding one entry to PRODUCTS or CATEGORIES auto-updates meta, JSON-LD, sitemap, 
 
 ## Rules
 - One <h1> per page. Meta descriptions ~150 chars.
-- Prices displayed EXCLUDING GST in AUD with itemized 10% GST calculation at checkout.
+- Prices displayed INCLUDING 10% GST in AUD (Inc. GST).
 - Web3Forms is retired — SMTP (nodemailer) and Resend are used.
 - Reply Portal default enabled at `/admin` (passcode gated).
 - Never commit secrets or .env variables to git.

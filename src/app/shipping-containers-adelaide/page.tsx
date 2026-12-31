@@ -3,9 +3,9 @@ import { SITE } from '@/config/site';
 import LocationPage from '@/components/LocationPage';
 
 export const metadata: Metadata = {
-  title: 'Shipping Containers for Sale Adelaide | SA Delivery | Box Mate',
+  title: 'Shipping Containers for Sale Adelaide | SA Delivery',
   description:
-    'Buy new and used shipping containers in Adelaide and South Australia. All sizes and types with local delivery. Prices from $2,090 ex GST. Get a free quote today.',
+    'Buy new and used shipping containers in Adelaide and South Australia. All sizes and types with local delivery. Prices from $2,090 Inc. GST.',
   alternates: {
     canonical: `https://${SITE.domain}/shipping-containers-adelaide/`,
   },

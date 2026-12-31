@@ -10,9 +10,9 @@ import JsonLd, { getBreadcrumbJsonLd } from '@/components/JsonLd';
 import { PRODUCTS, SITE } from '@/config/site';
 
 export const metadata = {
-  title: 'Container Site Offices & Modifications for Sale | Box Mate',
+  title: 'Container Site Offices & Modifications for Sale',
   description:
-    'Buy portable container site offices and custom modifications for construction, events and business. Office fit-outs, workshops. Prices from $12,990 ex GST. Australia-wide.',
+    'Buy portable container site offices and custom modifications for construction, events and business. Prices from $8,990 Inc. GST. Australia-wide delivery.',
   alternates: {
     canonical: `https://${SITE.domain}/shop/site-offices-modifications/`,
   },

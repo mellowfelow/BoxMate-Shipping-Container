@@ -29,7 +29,7 @@ export async function generateMetadata({
 
   return {
     title: `${prod.name} for Sale | From ${priceStr}`,
-    description: `Buy a ${prod.name.toLowerCase()}. ${prod.shortDescription} From ${priceStr}. ${prod.specs.externalDims}. Australia-wide delivery.`,
+    description: `Buy a ${prod.name.toLowerCase()}. From ${priceStr}. Australia-wide delivery from Brisbane QLD.`,
     keywords: [
       `${prod.name.toLowerCase()} for sale`,
       `${prod.size.toLowerCase()} shipping container for sale`,

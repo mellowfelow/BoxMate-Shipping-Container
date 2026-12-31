@@ -20,7 +20,7 @@ import JsonLd, { getBreadcrumbJsonLd } from '@/components/JsonLd';
 import { SITE, CONTACT } from '@/config/site';
 
 export const metadata: Metadata = {
-  title: 'Shipping Container Hire & Rental Australia | Box Mate',
+  title: 'Shipping Container Hire & Rental Australia',
   description:
     'Hire shipping containers Australia-wide. Short and long-term rental for storage, construction and events. Standard, refrigerated and modified containers. Get a free hire quote today.',
   alternates: {

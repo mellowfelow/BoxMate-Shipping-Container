@@ -11,7 +11,7 @@ import { SITE } from '@/config/site';
 export const metadata = {
   title: 'Custom Shipping Container Plans, Dimensions & 3D Studio Australia',
   description:
-    'Design your custom shipping container home, architectural studio, or commercial site office in live 2D and interactive 3D. Place windows, sliding glass walls, bi-fold doors, and decks on any side, or upload your own plans for an Australian GST-inclusive quote.',
+    'Design your custom shipping container home, studio or site office in 2D and 3D. Place windows, doors and decks, or upload your plans for an Inc. GST quote.',
   alternates: {
     canonical: `https://${SITE.domain}/custom-plans/`,
   },

@@ -16,6 +16,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/blog/',
     '/search/',
     '/compare/',
+    '/hire/',
+    '/shipping-containers-brisbane/',
+    '/shipping-containers-melbourne/',
+    '/shipping-containers-sydney/',
+    '/shipping-containers-perth/',
+    '/shipping-containers-adelaide/',
   ].map((path) => ({
     url: `${baseUrl}${path || '/'}`,
     lastModified: now,

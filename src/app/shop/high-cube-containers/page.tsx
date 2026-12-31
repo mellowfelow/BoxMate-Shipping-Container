@@ -9,9 +9,9 @@ import JsonLd, { getBreadcrumbJsonLd } from '@/components/JsonLd';
 import { PRODUCTS, SITE } from '@/config/site';
 
 export const metadata = {
-  title: 'High Cube Shipping Containers for Sale | 20ft & 40ft | Box Mate',
+  title: 'High Cube Shipping Containers for Sale | 20ft & 40ft',
   description:
-    'Buy 20ft and 40ft high cube shipping containers with extra height. New and used from $3,490 ex GST. 9ft 6in tall. Australia-wide delivery.',
+    'Buy 20ft and 40ft high cube shipping containers with extra height. New and used from $3,490 Inc. GST. 9ft 6in tall. Australia-wide delivery.',
   alternates: {
     canonical: `https://${SITE.domain}/shop/high-cube-containers/`,
   },

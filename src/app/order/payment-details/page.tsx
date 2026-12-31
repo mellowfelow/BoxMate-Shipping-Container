@@ -89,9 +89,9 @@ function PaymentDetailsInner() {
             <div className="text-[11px] font-semibold uppercase tracking-[0.2em] text-[#A67C52]">
               Verified Settlement Instructions
             </div>
-            <h1 className="mt-1 font-display text-3xl sm:text-4xl font-semibold text-[#141C18]">
+            <h2 className="mt-1 font-display text-3xl sm:text-4xl font-semibold text-[#141C18]">
               Quote #{data.orderRef}
-            </h1>
+            </h2>
             <p className="mt-1 text-sm text-[#4A544F]">Prepared for {data.customerName}</p>
           </div>
           <ShieldCheck className="w-7 h-7 text-[#A67C52] shrink-0" />

@@ -3,9 +3,9 @@ import { SITE } from '@/config/site';
 import LocationPage from '@/components/LocationPage';
 
 export const metadata: Metadata = {
-  title: 'Shipping Containers for Sale Brisbane | Local QLD Delivery | Box Mate',
+  title: 'Shipping Containers for Sale Brisbane | Local QLD Delivery',
   description:
-    'Buy new and used shipping containers in Brisbane and Queensland. Standard, high cube, refrigerated and modified containers. Local delivery from $2,090 ex GST. Free quotes.',
+    'Buy new and used shipping containers in Brisbane and Queensland. Standard, high cube, refrigerated and modified containers. Local delivery from $2,090 Inc. GST.',
   alternates: {
     canonical: `https://${SITE.domain}/shipping-containers-brisbane/`,
   },

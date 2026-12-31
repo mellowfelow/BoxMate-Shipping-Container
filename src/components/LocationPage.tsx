@@ -63,7 +63,7 @@ export default function LocationPage({ city, state, stateShort, introText }: Loc
               </div>
               <div className="flex items-center gap-2">
                 <ShieldCheck className="w-4 h-4 text-[#A67C52]" />
-                <span>All prices ex GST</span>
+                <span>All prices Inc. GST</span>
               </div>
             </div>
           </div>

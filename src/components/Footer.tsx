@@ -80,6 +80,11 @@ export default function Footer() {
                 </Link>
               </li>
               <li>
+                <Link href="/hire/" className="text-[#B7B2A5] hover:text-white transition-colors">
+                  Container Hire
+                </Link>
+              </li>
+              <li>
                 <Link href="/blog/" className="text-[#B7B2A5] hover:text-white transition-colors">
                   Buyer Guides
                 </Link>
@@ -119,6 +124,16 @@ export default function Footer() {
                   {CONTACT.email}
                 </a>
               </li>
+            </ul>
+            <h3 className="text-[10px] font-semibold uppercase tracking-[0.2em] text-[#A67C52] pt-2">
+              Delivery Areas
+            </h3>
+            <ul className="space-y-1 text-xs">
+              <li><Link href="/shipping-containers-brisbane/" className="text-[#B7B2A5] hover:text-white transition-colors">Brisbane</Link></li>
+              <li><Link href="/shipping-containers-sydney/" className="text-[#B7B2A5] hover:text-white transition-colors">Sydney</Link></li>
+              <li><Link href="/shipping-containers-melbourne/" className="text-[#B7B2A5] hover:text-white transition-colors">Melbourne</Link></li>
+              <li><Link href="/shipping-containers-perth/" className="text-[#B7B2A5] hover:text-white transition-colors">Perth</Link></li>
+              <li><Link href="/shipping-containers-adelaide/" className="text-[#B7B2A5] hover:text-white transition-colors">Adelaide</Link></li>
             </ul>
           </div>
         </div>

@@ -9,9 +9,9 @@ import JsonLd, { getBreadcrumbJsonLd } from '@/components/JsonLd';
 import { PRODUCTS, SITE } from '@/config/site';
 
 export const metadata = {
-  title: 'Container Pools for Sale Australia | 10ft, 20ft & 40ft | Box Mate',
+  title: 'Container Pools for Sale Australia | 10ft, 20ft & 40ft',
   description:
-    'Buy shipping container swimming pools installed Australia-wide. Plunge, lap and family pools from $14,990 ex GST. Fully fitted with filtration, heating and lighting.',
+    'Buy shipping container swimming pools installed Australia-wide. Plunge, lap and family pools from $14,990 Inc. GST. Filtration, heating and lighting included.',
   alternates: {
     canonical: `https://${SITE.domain}/shop/container-pools/`,
   },

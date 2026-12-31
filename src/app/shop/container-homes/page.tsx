@@ -10,9 +10,9 @@ import JsonLd, { getBreadcrumbJsonLd } from '@/components/JsonLd';
 import { PRODUCTS, SITE } from '@/config/site';
 
 export const metadata = {
-  title: 'Container Homes for Sale Australia | 20ft, 40ft & Expandable | Box Mate',
+  title: 'Container Homes for Sale Australia | 20ft, 40ft & Expandable',
   description:
-    'Buy shipping container homes from studio to 4-bedroom designs. Affordable, architecturally designed container houses. Prices from $24,990 ex GST. Delivered Australia-wide.',
+    'Buy shipping container homes from studio to 4-bedroom designs. Architecturally designed container houses from $24,990 Inc. GST. Delivered Australia-wide.',
   alternates: {
     canonical: `https://${SITE.domain}/shop/container-homes/`,
   },

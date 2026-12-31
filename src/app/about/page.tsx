@@ -8,9 +8,9 @@ import SmartImage from '@/components/SmartImage';
 import { SITE, CONTACT, BRAND } from '@/config/site';
 
 export const metadata = {
-  title: 'About Box Mate Shipping Containers | Brisbane QLD 4121',
+  title: 'About Us | Brisbane QLD 4121',
   description:
-    'SHIPPING CONTAINERS PTY LTD (ABN 41 635 891 735) trading as Box Mate Shipping Containers. Australian-owned supplier of containers, container homes, and container pools from Brisbane QLD 4121.',
+    'SHIPPING CONTAINERS PTY LTD (ABN 41 635 891 735). Australian-owned shipping container supplier based in Brisbane QLD 4121. Containers, homes and pools.',
   alternates: {
     canonical: `https://${SITE.domain}/about/`,
   },
