@@ -14,9 +14,21 @@ interface Slide {
   description: string;
   cta: { label: string; href: string };
   secondary?: { label: string; href: string };
+  brightImage?: boolean;
 }
 
 const SLIDES: Slide[] = [
+  {
+    image: '/images/hero-containers-stacked.jpg',
+    alt: 'Colorful shipping containers stacked against a bright blue sky in Australia',
+    tagline: 'Direct Australian Supply',
+    headline: 'Shipping Containers for Sale Across Australia.',
+    description:
+      'Brand new and used cargo-worthy 10ft, 20ft, 40ft & High Cube containers—transparently priced Inc. 10% GST with instant postcode delivery quotes.',
+    cta: { label: 'Shop All Containers', href: '/shop/' },
+    secondary: { label: 'Get a Quote', href: '/contact/' },
+    brightImage: true,
+  },
   {
     image: '/images/hero-container-home.jpg',
     alt: 'Luxury 40ft architectural shipping container home in coastal Australia',
@@ -28,16 +40,6 @@ const SLIDES: Slide[] = [
     secondary: { label: 'Custom Plans', href: '/custom-plans/' },
   },
   {
-    image: '/images/hero-container-yard.jpg',
-    alt: 'Shipping containers stacked at an Australian port yard at twilight',
-    tagline: 'Direct Australian Supply',
-    headline: 'Shipping Containers for Sale Across Australia.',
-    description:
-      'Brand new and used cargo-worthy 10ft, 20ft, 40ft & High Cube containers—transparently priced Inc. 10% GST with instant postcode delivery quotes.',
-    cta: { label: 'Shop All Containers', href: '/shop/' },
-    secondary: { label: 'Get a Quote', href: '/contact/' },
-  },
-  {
     image: '/images/container-pool.jpg',
     alt: 'Modern shipping container swimming pool installed in an Australian backyard',
     tagline: 'Container Swimming Pools',
@@ -47,8 +49,8 @@ const SLIDES: Slide[] = [
     cta: { label: 'View Pool Range', href: '/shop/container-pools/' },
   },
   {
-    image: '/images/hero-containers-stacked.jpg',
-    alt: 'Colorful shipping containers stacked against a blue sky',
+    image: '/images/hero-container-yard.jpg',
+    alt: 'Shipping containers at an Australian port yard at twilight',
     tagline: 'New & Used · High Cube · Side Opening',
     headline: 'Every Size. Every Spec.',
     description:
@@ -122,7 +124,11 @@ export default function HeroSlider() {
               sizes="100vw"
               className="scale-105"
             />
-            <div className="absolute inset-0 bg-gradient-to-r from-[#141C18]/90 via-[#141C18]/60 to-[#141C18]/30" />
+            <div className={`absolute inset-0 bg-gradient-to-r ${
+              s.brightImage
+                ? 'from-[#141C18]/80 via-[#141C18]/50 to-transparent'
+                : 'from-[#141C18]/90 via-[#141C18]/60 to-[#141C18]/30'
+            }`} />
           </div>
         ))}
       </div>
