@@ -29,7 +29,7 @@ const SLIDES: Slide[] = [
   },
   {
     image: '/images/hero-container-home.jpg',
-    alt: 'Luxury 40ft architectural shipping container home in coastal Australia',
+    alt: 'Colourful shipping container homes on an urban waterfront',
     tagline: 'Architectural Container Homes',
     headline: 'Live in a Shipping Container.',
     description:
@@ -39,7 +39,7 @@ const SLIDES: Slide[] = [
   },
   {
     image: '/images/container-pool.jpg',
-    alt: 'Modern shipping container swimming pool installed in an Australian backyard',
+    alt: 'Modern swimming pool with sunbeds at a stylish home at twilight',
     tagline: 'Container Swimming Pools',
     headline: 'Dive into Steel.',
     description:
@@ -58,7 +58,7 @@ const SLIDES: Slide[] = [
   },
   {
     image: '/images/site-office-container.jpg',
-    alt: 'Modified shipping container site office on a construction site',
+    alt: 'Portable cabin site office with blue door in an outdoor setting',
     tagline: 'Site Offices & Modifications',
     headline: 'Your Office. Delivered.',
     description:
