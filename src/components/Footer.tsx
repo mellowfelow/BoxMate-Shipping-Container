@@ -6,49 +6,40 @@ import BrandLogo from './BrandLogo';
 export default function Footer() {
   return (
     <footer className="bg-[#141C18] text-[#D8D4C9] border-t border-white/10">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 lg:py-20">
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-12 pb-14 border-b border-white/10">
-          {/* Brand & Australian Entity Credentials */}
-          <div className="lg:col-span-5 space-y-5">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 lg:py-14">
+        <div className="grid grid-cols-2 lg:grid-cols-12 gap-x-6 gap-y-8 pb-8 border-b border-white/10">
+          {/* Brand */}
+          <div className="col-span-2 lg:col-span-4 space-y-3">
             <Link href="/" className="inline-block">
-              <BrandLogo variant="dark" subtitle="Architectural Containers · Homes · Pools" />
+              <BrandLogo variant="dark" />
             </Link>
-
-            <p className="text-sm text-[#B7B2A5] leading-relaxed max-w-md">
-              Direct Australian supplier of single-trip and cargo-worthy ISO shipping containers,
-              architectural container homes, and turnkey container pools. Transparent GST-inclusive
-              pricing with nationwide delivery from Brisbane QLD 4121.
+            <p className="text-xs text-[#B7B2A5] leading-relaxed max-w-sm">
+              Direct Australian supplier of ISO shipping containers, container homes, and
+              container pools. GST-inclusive pricing with nationwide delivery from Brisbane.
             </p>
-
-            {/* ABN & ABR Verification Block */}
-            <div className="bg-white/[0.04] border border-white/10 p-4 space-y-2.5 max-w-md">
-              <div className="flex flex-wrap items-center gap-2.5">
-                <a
-                  href={SITE.abrUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center gap-1.5 bg-[#A67C52] hover:bg-[#B88B5E] text-white text-[10px] font-semibold uppercase tracking-[0.14em] px-2.5 py-1 transition-colors"
-                >
-                  <ShieldCheck className="w-3.5 h-3.5" />
-                  <span>Verify on ABR</span>
-                  <ExternalLink className="w-3 h-3" />
-                </a>
-                <span className="font-mono text-xs text-white font-semibold">
-                  ABN {SITE.abn}
-                </span>
-              </div>
-              <div className="text-xs text-[#A39E91]">
-                {SITE.legalEntity} · {SITE.abnStatus} · GST {SITE.gstRegistered}
-              </div>
+            <div className="flex flex-wrap items-center gap-2 pt-1">
+              <a
+                href={SITE.abrUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-1 bg-[#A67C52] hover:bg-[#B88B5E] text-white text-[10px] font-semibold uppercase tracking-[0.12em] px-2 py-0.5 transition-colors"
+              >
+                <ShieldCheck className="w-3 h-3" />
+                <span>Verify ABN</span>
+                <ExternalLink className="w-2.5 h-2.5" />
+              </a>
+              <span className="font-mono text-[11px] text-[#A39E91]">
+                {SITE.abn}
+              </span>
             </div>
           </div>
 
           {/* Collections */}
-          <div className="lg:col-span-3 space-y-4">
-            <h3 className="text-xs font-semibold uppercase tracking-[0.2em] text-[#A67C52]">
+          <div className="lg:col-span-3 space-y-2.5">
+            <h3 className="text-[10px] font-semibold uppercase tracking-[0.2em] text-[#A67C52]">
               Collections
             </h3>
-            <ul className="space-y-2.5 text-sm">
+            <ul className="space-y-1 text-xs">
               <li>
                 <Link href="/shop/" className="text-[#D8D4C9] hover:text-white transition-colors">
                   All Containers
@@ -60,7 +51,7 @@ export default function Footer() {
                     href={`/shop/${cat.slug}/`}
                     className="text-[#B7B2A5] hover:text-white transition-colors"
                   >
-                    {cat.name}
+                    {cat.shortTitle}
                   </Link>
                 </li>
               ))}
@@ -68,30 +59,24 @@ export default function Footer() {
           </div>
 
           {/* Company */}
-          <div className="lg:col-span-2 space-y-4">
-            <h3 className="text-xs font-semibold uppercase tracking-[0.2em] text-[#A67C52]">
+          <div className="lg:col-span-2 space-y-2.5">
+            <h3 className="text-[10px] font-semibold uppercase tracking-[0.2em] text-[#A67C52]">
               Company
             </h3>
-            <ul className="space-y-2.5 text-sm">
+            <ul className="space-y-1 text-xs">
               <li>
                 <Link href="/about/" className="text-[#B7B2A5] hover:text-white transition-colors">
-                  About Us &amp; ABR
+                  About Us
                 </Link>
               </li>
               <li>
-                <Link
-                  href="/wholesale/"
-                  className="text-[#B7B2A5] hover:text-white transition-colors"
-                >
-                  Commercial &amp; Fleet
+                <Link href="/wholesale/" className="text-[#B7B2A5] hover:text-white transition-colors">
+                  Commercial
                 </Link>
               </li>
               <li>
-                <Link
-                  href="/custom-plans/"
-                  className="text-[#B7B2A5] hover:text-white transition-colors"
-                >
-                  Custom Plans &amp; 3D Studio
+                <Link href="/custom-plans/" className="text-[#B7B2A5] hover:text-white transition-colors">
+                  Custom Plans
                 </Link>
               </li>
               <li>
@@ -101,35 +86,35 @@ export default function Footer() {
               </li>
               <li>
                 <Link href="/faq/" className="text-[#B7B2A5] hover:text-white transition-colors">
-                  Delivery &amp; FAQ
+                  FAQ
                 </Link>
               </li>
               <li>
                 <Link href="/contact/" className="text-[#B7B2A5] hover:text-white transition-colors">
-                  Contact Brisbane Desk
+                  Contact
                 </Link>
               </li>
             </ul>
           </div>
 
-          {/* Brisbane Dispatch Desk */}
-          <div className="lg:col-span-2 space-y-4">
-            <h3 className="text-xs font-semibold uppercase tracking-[0.2em] text-[#A67C52]">
+          {/* Contact */}
+          <div className="col-span-2 lg:col-span-3 space-y-2.5">
+            <h3 className="text-[10px] font-semibold uppercase tracking-[0.2em] text-[#A67C52]">
               Brisbane Dispatch
             </h3>
-            <ul className="space-y-3 text-sm text-[#B7B2A5]">
-              <li className="flex items-start gap-2.5">
-                <MapPin className="w-4 h-4 text-[#A67C52] shrink-0 mt-0.5" />
+            <ul className="space-y-1.5 text-xs text-[#B7B2A5]">
+              <li className="flex items-center gap-2">
+                <MapPin className="w-3.5 h-3.5 text-[#A67C52] shrink-0" />
                 <span>{CONTACT.location}</span>
               </li>
-              <li className="flex items-center gap-2.5">
-                <Phone className="w-4 h-4 text-[#A67C52] shrink-0" />
+              <li className="flex items-center gap-2">
+                <Phone className="w-3.5 h-3.5 text-[#A67C52] shrink-0" />
                 <a href={`tel:${CONTACT.phone.replace(/\s+/g, '')}`} className="hover:text-white">
                   {CONTACT.phone}
                 </a>
               </li>
-              <li className="flex items-start gap-2.5">
-                <Mail className="w-4 h-4 text-[#A67C52] shrink-0 mt-0.5" />
+              <li className="flex items-center gap-2">
+                <Mail className="w-3.5 h-3.5 text-[#A67C52] shrink-0" />
                 <a href={`mailto:${CONTACT.email}`} className="hover:text-white break-all">
                   {CONTACT.email}
                 </a>
@@ -138,18 +123,15 @@ export default function Footer() {
           </div>
         </div>
 
-        {/* Bottom Copyright Row — Zero Agent API Links */}
-        <div className="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-[#8C877B]">
+        {/* Copyright */}
+        <div className="pt-5 flex flex-col sm:flex-row items-center justify-between gap-2 text-[11px] text-[#8C877B]">
           <div>
-            &copy; {new Date().getFullYear()} {SITE.legalEntity} trading as {SITE.name}. All rights reserved.
+            &copy; {new Date().getFullYear()} {SITE.legalEntity} t/a {SITE.name}
           </div>
-          <div className="flex items-center gap-5">
-            <span>Prices in AUD Inc. 10% GST</span>
-            <Link
-              href="/admin/"
-              className="text-[#8C877B] hover:text-[#D8D4C9] transition-colors"
-            >
-              Staff Reply Portal
+          <div className="flex items-center gap-4">
+            <span>AUD Inc. GST</span>
+            <Link href="/admin/" className="text-[#8C877B] hover:text-[#D8D4C9] transition-colors">
+              Staff Portal
             </Link>
           </div>
         </div>
