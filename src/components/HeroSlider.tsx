@@ -14,7 +14,6 @@ interface Slide {
   description: string;
   cta: { label: string; href: string };
   secondary?: { label: string; href: string };
-  brightImage?: boolean;
 }
 
 const SLIDES: Slide[] = [
@@ -27,7 +26,6 @@ const SLIDES: Slide[] = [
       'Brand new and used cargo-worthy 10ft, 20ft, 40ft & High Cube containers—transparently priced Inc. 10% GST with instant postcode delivery quotes.',
     cta: { label: 'Shop All Containers', href: '/shop/' },
     secondary: { label: 'Get a Quote', href: '/contact/' },
-    brightImage: true,
   },
   {
     image: '/images/hero-container-home.jpg',
@@ -124,11 +122,7 @@ export default function HeroSlider() {
               sizes="100vw"
               className="scale-105"
             />
-            <div className={`absolute inset-0 bg-gradient-to-r ${
-              s.brightImage
-                ? 'from-[#141C18]/80 via-[#141C18]/50 to-transparent'
-                : 'from-[#141C18]/90 via-[#141C18]/60 to-[#141C18]/30'
-            }`} />
+            <div className="absolute inset-0 bg-gradient-to-r from-[#141C18]/75 via-[#141C18]/40 to-transparent" />
           </div>
         ))}
       </div>
